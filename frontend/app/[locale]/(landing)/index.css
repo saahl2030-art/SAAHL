@@ -1,0 +1,371 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  --shadow-card: 0 4px 24px -4px hsl(220 30% 15% / 0.08);
+  --shadow-elevated: 0 12px 40px -8px hsl(220 30% 15% / 0.15);
+  --shadow-glow: 0 0 40px hsl(42 65% 58% / 0.3);
+
+  --animate-float: float 3s ease-in-out infinite;
+  --animate-pulse-glow: pulse-glow 2s ease-in-out infinite;
+  --animate-slide-up: slide-up 0.6s ease-out forwards;
+  --animate-fade-in: fade-in 0.4s ease-out forwards;
+}
+
+@layer base {
+  :root {
+    /* Primary - Golden Sand (Trust, Premium UAE) */
+    --primary: 42 65% 58%;
+    --primary-foreground: 220 30% 15%;
+
+    /* Background - Warm Cream */
+    --background: 40 30% 98%;
+    --foreground: 220 30% 15%;
+
+    /* Card - Clean White */
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 15%;
+
+    /* Popover */
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 15%;
+
+    /* Secondary - Deep Navy */
+    --secondary: 215 55% 22%;
+    --secondary-foreground: 40 30% 98%;
+
+    /* Muted - Soft Gray */
+    --muted: 40 20% 94%;
+    --muted-foreground: 220 15% 45%;
+
+    /* Accent - Soft Teal */
+    --accent: 175 50% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border & Input */
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 42 65% 58%;
+
+    --radius: 1rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 30% 15%;
+    --sidebar-primary: 42 65% 58%;
+    --sidebar-primary-foreground: 220 30% 15%;
+    --sidebar-accent: 40 20% 94%;
+    --sidebar-accent-foreground: 220 30% 15%;
+    --sidebar-border: 40 20% 88%;
+    --sidebar-ring: 42 65% 58%;
+
+    /* Custom Sahel Tokens */
+    --gradient-hero: linear-gradient(135deg,
+        hsl(42 65% 58%) 0%,
+        hsl(35 70% 50%) 100%);
+    --gradient-secondary: linear-gradient(135deg,
+        hsl(215 55% 22%) 0%,
+        hsl(220 50% 30%) 100%);
+    --gradient-accent: linear-gradient(135deg,
+        hsl(175 50% 40%) 0%,
+        hsl(180 45% 50%) 100%);
+  }
+
+  .dark {
+    --primary: 42 65% 58%;
+    --primary-foreground: 220 30% 10%;
+
+    --background: 220 25% 8%;
+    --foreground: 40 20% 95%;
+
+    --card: 220 25% 12%;
+    --card-foreground: 40 20% 95%;
+
+    --popover: 220 25% 12%;
+    --popover-foreground: 40 20% 95%;
+
+    --secondary: 42 50% 45%;
+    --secondary-foreground: 220 30% 10%;
+
+    --muted: 220 20% 18%;
+    --muted-foreground: 40 15% 65%;
+
+    --accent: 175 45% 45%;
+    --accent-foreground: 220 30% 10%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 42 65% 58%;
+
+    --sidebar-background: 220 25% 10%;
+    --sidebar-foreground: 40 20% 95%;
+    --sidebar-primary: 42 65% 58%;
+    --sidebar-primary-foreground: 220 30% 10%;
+    --sidebar-accent: 220 20% 18%;
+    --sidebar-accent-foreground: 40 20% 95%;
+    --sidebar-border: 220 20% 20%;
+    --sidebar-ring: 42 65% 58%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Inter", "Cairo", sans-serif;
+  }
+
+  /* Arabic text styling */
+  .font-arabic {
+    font-family: "Cairo", "Inter", sans-serif;
+  }
+}
+
+@layer components {
+
+  /* Glass Card Effect */
+  .glass-card {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50 rounded-2xl;
+    box-shadow: var(--shadow-card);
+  }
+
+  /* Elevated Card */
+  .elevated-card {
+    @apply bg-card rounded-2xl border border-border/30;
+    box-shadow: var(--shadow-elevated);
+  }
+
+  /* Gradient Text */
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-hero);
+  }
+
+  /* Hero Button */
+  .btn-hero {
+    @apply relative overflow-hidden px-8 py-4 rounded-2xl font-semibold text-primary-foreground transition-all duration-300;
+    background: var(--gradient-hero);
+    box-shadow: var(--shadow-glow);
+  }
+
+  .btn-hero:hover {
+    @apply scale-105;
+    box-shadow: 0 0 60px hsl(42 65% 58% / 0.5);
+  }
+
+  /* Secondary Button */
+  .btn-secondary {
+    @apply px-8 py-4 rounded-2xl font-semibold border-2 border-secondary text-secondary transition-all duration-300 hover:bg-secondary hover:text-secondary-foreground;
+  }
+
+  /* Feature Card */
+  .feature-card {
+    @apply p-6 rounded-2xl bg-card border border-border/50 transition-all duration-300 hover:border-primary/50;
+    box-shadow: var(--shadow-card);
+  }
+
+  .feature-card:hover {
+    box-shadow: var(--shadow-elevated);
+    transform: translateY(-4px);
+  }
+
+  /* Icon Container */
+  .icon-container {
+    @apply w-14 h-14 rounded-xl flex items-center justify-center;
+    background: var(--gradient-hero);
+  }
+
+  /* Step Indicator */
+  .step-number {
+    @apply w-12 h-12 rounded-full flex items-center justify-center font-bold text-lg text-primary-foreground;
+    background: var(--gradient-hero);
+  }
+
+  /* Mobile Nav Item */
+  .nav-item {
+    @apply flex flex-col items-center gap-1 p-3 rounded-xl transition-all duration-200 text-muted-foreground;
+  }
+
+  .nav-item.active {
+    @apply text-primary bg-primary/10;
+  }
+
+  .nav-item:hover {
+    @apply text-primary;
+  }
+}
+
+@layer utilities {
+  .container {
+    width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+  }
+
+  @media (min-width: 640px) {
+    .container {
+      max-width: 640px;
+    }
+  }
+
+  @media (min-width: 768px) {
+    .container {
+      max-width: 768px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container {
+      max-width: 1024px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .container {
+      max-width: 1280px;
+    }
+  }
+
+  /* Smooth scroll */
+  .scroll-smooth {
+    scroll-behavior: smooth;
+  }
+
+  /* Hide scrollbar */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Safe area padding for mobile */
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 1rem);
+  }
+
+  .safe-top {
+    padding-top: env(safe-area-inset-top, 0);
+  }
+}
+
+/* Animations */
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-glow {
+
+  0%,
+  100% {
+    box-shadow: 0 0 20px hsl(42 65% 58% / 0.3);
+  }
+
+  50% {
+    box-shadow: 0 0 40px hsl(42 65% 58% / 0.5);
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.6s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out forwards;
+}
+
+.animation-delay-100 {
+  animation-delay: 0.1s;
+}
+
+.animation-delay-200 {
+  animation-delay: 0.2s;
+}
+
+.animation-delay-300 {
+  animation-delay: 0.3s;
+}
+
+.animation-delay-400 {
+  animation-delay: 0.4s;
+}
+
+.animation-delay-500 {
+  animation-delay: 0.5s;
+}

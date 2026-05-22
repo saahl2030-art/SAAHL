@@ -1,0 +1,17 @@
+Django>=5.0
+djangorestframework
+django-cors-headers
+google-generativeai==0.8.5
+resend
+python-dotenv
+Pillow
+stripe
+psycopg2-binary
+cloudinary==1.38.0
+dj-database-url
+whitenoise
+django-cloudinary-storage==0.3.0
+gunicorn
+urllib3==1.26.12
+pusher
+

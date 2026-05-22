@@ -1,0 +1,83 @@
+{% extends "admin/base_site.html" %} {% load i18n admin_urls static %} {% block breadcrumbs %}
+<div class="breadcrumbs">
+  <a href="{% url 'admin:index' %}">{% trans 'Home' %}</a>
+  &rsaquo;
+  <a href="{% url 'admin:app_list' app_label='users' %}">Users</a> &rsaquo;
+  <a href="{% url 'admin:users_user_changelist' %}">Users</a>
+  &rsaquo; Send Notification
+</div>
+{% endblock %} {% block content %}
+<div id="content-main">
+  <form method="post">
+    {% csrf_token %}
+    <input type="hidden" name="action" value="send_notification_action" />
+    <div>
+      {% if form.errors %}
+      <p class="errornote">
+        {% if form.errors.items|length == 1 %}{% trans "Please correct the error below." %}{% else %}{% trans "Please correct the errors below." %}{% endif %}
+      </p>
+      {{ form.non_field_errors }} {% endif %}
+
+      <fieldset class="module aligned">
+        <h2>Notification Details</h2>
+        <p>
+          Sending إشعار to <strong>{{ items.count }}</strong> selected users:
+        </p>
+        <ul>
+          {% for user in items %}
+          <li>{{ user.username }} ({{ user.email|default:"No email" }})</li>
+          {% endfor %}
+        </ul>
+
+        {% for field in form %} {% if field.is_hidden %} {{ field }} {% else %}
+        <div class="form-row">
+          {{ field.errors }}
+          <div class="fieldBox">
+            {{ field.label_tag }} {{ field }} {% if field.help_text %}
+            <div class="help">{{ field.help_text|safe }}</div>
+            {% endif %}
+          </div>
+        </div>
+        {% endif %} {% endfor %}
+      </fieldset>
+
+      <div class="submit-row">
+        <input
+          type="submit"
+          name="apply"
+          value="Send Notification"
+          class="default"
+        />
+        <a
+          href="#"
+          onclick="window.history.back(); return false;"
+          class="button cancel-link"
+          >Cancel</a
+        >
+      </div>
+    </div>
+  </form>
+</div>
+
+<style>
+  .form-row {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+  }
+  .form-row label {
+    display: inline-block;
+    width: 160px;
+    font-weight: bold;
+  }
+  .form-row input[type="text"],
+  .form-row textarea {
+    width: 400px;
+  }
+  .module h2 {
+    background: #79aec8;
+    color: white;
+    padding: 10px;
+    margin: 0 0 10px 0;
+  }
+</style>
+{% endblock %}

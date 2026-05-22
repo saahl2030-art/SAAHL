@@ -1,0 +1,1669 @@
+{
+  "common": {
+    "title": "ساهل",
+    "rights": "جميع الحقوق محفوظة.",
+    "terms": "الشروط والأحكام"
+  },
+  "Landing": {
+    "header": {
+      "nav": {
+        "kafala": "نقل كفالة",
+        "howItWorks": "كيف يعمل",
+        "features": "المميزات",
+        "startNow": "ابدأ الآن"
+      },
+      "auth": {
+        "login": "تسجيل الدخول",
+        "startNow": "ابدأ الآن"
+      }
+    },
+    "hero": {
+      "badge": "منصة ساهل - نربط الأسر بالمكاتب المعتمدة",
+      "title": "ابحث بثقة",
+      "subtitle": "عن المساعدة المناسبة عبر مكاتب مرخصة",
+      "description": "ساهل توفر بيئة رقمية منظمة لعرض خدمات مكاتب الاستقدام ، وتمكينك من المقارنة والتواصل بوضوح عبر بحث بالذكاء الاصطناعي",
+      "cta": {
+        "search": "ابدأ البحث",
+        "agency": "سجل مكتبك المعتمد"
+      },
+      "trust": {
+        "licensed": "تواصل مباشر بين الأطراف",
+        "secure": "تنظيم رقمي واضح",
+        "guarantee": "ضمان فترة التجربة"
+      },
+      "stats": {
+        "offices": "مكتب معتمد",
+        "families": "عائلة سعيدة",
+        "emirates": "إمارات"
+      }
+    },
+    "whatIsSahel": {
+      "badge": "ما هي منصة ساهل؟",
+      "title": "منصة تنظيمية رقمية للوصول إلى مكاتب الاستقدام المرخّصة",
+      "description": "ساهل هي منصة رقمية تنظيمية تهدف إلى تسهيل الوصول إلى مكاتب الاستقدام المرخّصة داخل دولة الإمارات، وتنظيم عرض خدماتها وربطها بالكفلاء بطريقة تقنية واضحة وشفافة.",
+      "notDo": {
+        "title": "ما لا تقوم به المنصة:",
+        "list": [
+          "لا تقوم بالتوظيف أو الاستقدام",
+          "لا تمثل أي طرف (كفيل أو مكتب)",
+          "لا تدير أو تستلم أي مبالغ مالية",
+          "دورها يقتصر على التنظيم الرقمي والتسهيل فقط"
+        ]
+      }
+    },
+    "howItWorks": {
+      "badge": "عملية بسيطة",
+      "title": "كيف يعمل",
+      "description": "ثلاث خطوات بسيطة للعثور على العاملة المنزلية وتوظيفها",
+      "steps": {
+        "1": {
+          "title": "ابحث وتطابق",
+          "description": "تصفح العاملات المعتمدات أو استخدم الذكاء الاصطناعي للعثور على المطابقة المثالية لاحتياجات عائلتك."
+        },
+        "2": {
+          "title": "أكمل الطلب",
+          "description": "احجز اختيارك بدفع آمن. راجع العقود والشروط قبل التأكيد."
+        },
+        "3": {
+          "title": "إتمام الإجراء",
+          "description": "استلم أو احصل على التوصيل. استمتع بفترة تجربة مع ضمان استبدال كامل."
+        }
+      }
+    },
+    "challenges": {
+      "badge": "تنظيم بمستوى مختلف",
+      "title": "تنظيم يعيد تشكيل التجربة",
+      "description": "ساهل تعيد تعريف تجربة البحث والتواصل عبر إطار رقمي منظم يرفع مستوى الشفافية والكفاءة ويمنح الطرفين وضوحاً أكبر في كل خطوة.",
+      "list": {
+        "info": {
+          "title": "وضوح كامل",
+          "description": "كل خطوة معروضة بترتيب واضح بعيداً عن العشوائية."
+        },
+        "compare": {
+          "title": "مقارنة عملية وموضوعية",
+          "description": "عرض منظم يمكّن من تقييم الخيارات بوضوح."
+        },
+        "clarity": {
+          "title": "معلومات دقيقة في مكان واحد",
+          "description": "تنظيم البيانات بدل تشتتها بين قنوات متعددة."
+        },
+        "channels": {
+          "title": "تنظيم احترافي للتواصل",
+          "description": "إطار واضح يحكم العلاقة بين الكفلاء والمكاتب."
+        },
+        "exhausting": {
+          "title": "كفاءة أعلى ووقت أقل",
+          "description": "تقليل التعقيد وتحسين سرعة اتخاذ القرار."
+        }
+      }
+    },
+    "solution": {
+      "badge": "الآلية",
+      "title": "آلية تنظيم رقمية واضحة",
+      "description": "ساهل توفّر بيئة رقمية موحّدة تنظّم عملية العرض والتواصل بين الكفلاء ومكاتب الاستقدام المرخّصة، مما يساعد على وضوح الخيارات، تنظيم الطلبات، وتحسين تجربة المستخدم للطرفين.",
+      "stats": {
+        "licensed": "مكاتب مرخّصة فقط",
+        "operational": "تدخل تشغيلي"
+      }
+    },
+    "features": {
+      "badge": "لماذا ساهِل",
+      "title": "مصمم للعائلات",
+      "description": "كل ما تحتاجه للعثور على العاملة المناسبة وتوظيفها براحة بال",
+      "list": {
+        "ai": {
+          "title": "مطابقة ذكية بالذكاء الاصطناعي",
+          "description": "أجب على بضعة أسئلة ويجد الذكاء الاصطناعي العاملة المثالية لاحتياجات عائلتك الفريدة."
+        },
+        "certified": {
+          "title": "مكاتب معتمدة",
+          "description": "جميع مكاتب الاستقدام مرخصة ومعتمدة. سلامتك أولويتنا."
+        },
+        "booking": {
+          "title": "حجز لمدة 3 ساعات",
+          "description": "احجز اختيارك فوراً. لديك 3 ساعات لإتمام الحجز بشكل آمن."
+        },
+        "emirates": {
+          "title": "جميع الإمارات السبع",
+          "description": "اعثر على عاملات في دبي، أبوظبي، الشارقة، وفي جميع أنحاء الإمارات."
+        },
+        "video": {
+          "title": "ملفات فيديو",
+          "description": "شاهد مقدمات فيديو قصيرة للتعرف على العاملات قبل اتخاذ قرارك."
+        },
+        "guarantee": {
+          "title": "ضمان الاستبدال",
+          "description": "غير راضٍ خلال فترة التجربة؟ احصل على استبدال أو استرداد بدون متاعب."
+        }
+      }
+    },
+    "userType": {
+      "title": "سجّل اهتمامك الآن",
+      "sponsor": {
+        "badge": "للكفلاء",
+        "title": "ساهل للكفلاء",
+        "description": "قيمة حقيقية تجعل تجربتك أسهل وأوضح",
+        "benefits": {
+          "direct": {
+            "title": "وصول مباشر",
+            "description": "لمكاتب مرخّصة فقط بدون وسطاء"
+          },
+          "compare": {
+            "title": "مقارنة واضحة",
+            "description": "بين الخيارات المتاحة بسهولة"
+          },
+          "organize": {
+            "title": "تنظيم الطلبات",
+            "description": "بسهولة وبدون تعقيد"
+          },
+          "saveTime": {
+            "title": "توفير الوقت",
+            "description": "تقليل الوقت والجهد المستهلك"
+          },
+          "trust": {
+            "title": "تجربة موثوقة",
+            "description": "رقمية وبسيطة ومنظمة"
+          }
+        },
+        "cta": "سجّل كـكفيل"
+      },
+      "office": {
+        "badge": "لمكاتب الاستقدام",
+        "title": "ساهل لمكاتب الاستقدام",
+        "description": "قناة رقمية منظمة لعرض خدماتكم والوصول لفئة مستهدفة",
+        "benefits": {
+          "channel": {
+            "title": "قناة رقمية منظمة",
+            "description": "لعرض الخدمات بوضوح"
+          },
+          "targeted": {
+            "title": "وصول مستهدف",
+            "description": "لفئة حقيقية من الكفلاء"
+          },
+          "fewerInquiries": {
+            "title": "تقليل الاستفسارات",
+            "description": "العشوائية غير المؤهلة"
+          },
+          "management": {
+            "title": "إدارة أوضح",
+            "description": "للطلبات والمتابعة"
+          },
+          "professional": {
+            "title": "ظهور احترافي",
+            "description": "يعزز حضوركم وموثوقيتكم الرقمية"
+          }
+        },
+        "cta": "سجّل مكتبك"
+      }
+    },
+    "policy": {
+      "badge": "سياسة المنصة",
+      "title": "الشفافية والالتزام",
+      "description": "نلتزم بأعلى معايير الشفافية والامتثال للأنظمة المعمول بها",
+      "list": {
+        "regulatory": {
+          "title": "منصة تنظيمية فقط",
+          "description": "دور ساهل يقتصر على تنظيم العرض والتواصل الرقمي بين الأطراف"
+        },
+        "noRecruitment": {
+          "title": "لا تمارس أي نشاط توظيفي",
+          "description": "المنصة لا تقوم بالتوظيف أو الاستقدام بشكل مباشر أو غير مباشر"
+        },
+        "noFunds": {
+          "title": "لا تستلم أو تدير أي مبالغ مالية",
+          "description": "جميع المعاملات المالية تتم مباشرة بين الكفيل والمكتب خارج المنصة"
+        },
+        "neutral": {
+          "title": "لا تمثل أي مكتب أو كفيل",
+          "description": "المنصة محايدة ولا تمثل مصالح أي طرف من الأطراف"
+        },
+        "responsibility": {
+          "title": "البيانات مسؤولية الجهة المقدّمة لها",
+          "description": "كل مكتب مسؤول عن دقة وصحة البيانات التي يقدمها عبر المنصة"
+        },
+        "compliance": {
+          "title": "الالتزام بتوجيهات الجهات المختصة",
+          "description": "المنصة تلتزم بجميع التوجيهات والأنظمة الصادرة من الجهات الحكومية المختصة في دولة الإمارات"
+        }
+      }
+    },
+    "bottomNav": {
+      "dashboard": "لوحة التحكم",
+      "bookings": "الحجوزات",
+      "messages": "الرسائل",
+      "profile": "الملف الشخصي"
+    }
+  },
+  "SponsorSearch": {
+    "title": "ابحث عن عاملة منزل مثالية",
+    "subtitle": "ابحث واتصل بأفضل مكاتب التوظيف في الإمارات.",
+    "sidebar": {
+      "title": "تحسين البحث",
+      "emirate": "الإمارة",
+      "selectEmirate": "اختر الإمارة",
+      "emirates": {
+        "dubai": "دبي",
+        "abu-dhabi": "أبوظبي",
+        "sharjah": "الشارقة",
+        "ajman": "عجمان",
+        "umm-al-quwain": "أم القيوين",
+        "ras-al-khaimah": "رأس الخيمة",
+        "fujairah": "الفجيرة"
+      },
+      "nationality": "الجنسية",
+      "experienceLevel": "مستوى الخبرة",
+      "searchButton": "بحث",
+      "resetFilters": "إعادة تعيين المرشحات"
+    },
+    "results": {
+      "showing": "عرض {count} النتائج",
+      "sortBy": "الترتيب حسب:",
+      "sortOptions": {
+        "relevance": "الأكثر صلة",
+        "experience": "الخبرة",
+        "recent": "الأحدث"
+      },
+      "noResults": "لا توجد نتائج مطابقة لبحثك",
+      "fromAbroad": "من الخارج",
+      "fromOffice": "من {name}",
+      "yearsOld": "{count} سنة",
+      "yearsExperience": "{count} سنوات",
+      "available": "متاح",
+      "viewProfile": "عرض الملف الشخصي"
+    },
+    "nationalities": {
+      "philippines": "الفلبين",
+      "indonesia": "إندونيسيا",
+      "sri-lanka": "سريلانكا",
+      "ethiopia": "إثيوبيا"
+    },
+    "experienceLevels": {
+      "0-2": "0 - 2 سنة",
+      "3-5": "3 - 5 سنوات",
+      "5-plus": "5+ سنوات"
+    }
+  },
+  "Auth": {
+    "ResetPassword": {
+      "title": "إعادة تعيين كلمة المرور",
+      "description": "يرجى إدخال كلمة المرور الجديدة أدناه لاستعادة الوصول إلى حسابك.",
+      "newPassword": "كلمة المرور الجديدة",
+      "newPasswordPlaceholder": "أدخل كلمة المرور الجديدة",
+      "confirmPassword": "تأكيد كلمة المرور",
+      "confirmPasswordPlaceholder": "تأكيد كلمة المرور الجديدة",
+      "passwordRequirements": "متطلبات كلمة المرور:",
+      "reqLength": "8 أحرف على الأقل",
+      "reqComplexity": "يجب أن تتضمن أرقاماً ورموزاً خاصة",
+      "updateButton": "تحديث كلمة المرور",
+      "successTitle": "تم تحديث كلمة المرور بنجاح",
+      "successMessage": "تم تحديث كلمة المرور الخاصة بك بنجاح. يمكنك الآن تسجيل الدخول بكلمة المرور الجديدة.",
+      "goToLogin": "العودة لتسجيل الدخول",
+      "errors": {
+        "invalidLink": "رابط غير صالح أو منتهي الصلاحية",
+        "invalidLinkDesc": "رابط إعادة تعيين كلمة المرور غير صالح أو انتهت صلاحيته. يرجى طلب رابط جديد.",
+        "updateFailed": "فشل التحديث",
+        "updateFailedDesc": "تعذر تحديث كلمة المرور الخاصة بك. يرجى المحاولة مرة أخرى لاحقاً."
+      }
+    },
+    "ChooseAccount": {
+      "title": "ساهِل",
+      "subtitle": "للوساطة التجارية",
+      "kafeel": {
+        "title": "كفيل",
+        "description": "ابحث عن المساعدة المنزلية"
+      },
+      "office": {
+        "title": "مكتب توظيف",
+        "description": "مراكز استقدام العمالة المساعدة"
+      },
+      "kafala": {
+        "title": "نقل الكفالة",
+        "description": "طلبات نقل الكفالة – التواصل مباشر"
+      },
+      "alreadyHaveAccount": "لديك حساب بالفعل؟",
+      "login": "تسجيل الدخول"
+    },
+    "Login": {
+      "back": "رجوع",
+      "title": "تسجيل الدخول",
+      "welcomeBack": "أهلاً بعودتك إلى ساهِل",
+      "verificationPrompt": "أدخل رمز التحقق المرسل إلى بريدك",
+      "code": "رمز التحقق",
+      "email": "البريد الإلكتروني",
+      "password": "كلمة المرور",
+      "showPassword": "عرض كلمة المرور",
+      "forgotPassword": "هل نسيت كلمة المرور؟",
+      "processing": "جاري المعالجة...",
+      "loginButton": "تسجيل الدخول",
+      "verifying": "جاري التحقق...",
+      "confirm": "تأكيد",
+      "noAccount": "ليس لديك حساب؟",
+      "createAccount": "إنشاء حساب جديد",
+      "toastVerificationSent": "تم إرسال رمز التحقق",
+      "toastLoginSuccess": "تم تسجيل الدخول بنجاح!",
+      "toastVerificationSuccess": "تم التحقق بنجاح!",
+      "errors": {
+        "emailRequired": "البريد الإلكتروني مطلوب",
+        "passwordRequired": "كلمة المرور مطلوبة",
+        "invalidCode": "الرمز مطلوب",
+        "invalidData": "خطأ في البيانات",
+        "invalidDataDesc": "يرجى تصحيح الأخطاء المشار إليها",
+        "loginFailed": "فشل تسجيل الدخول",
+        "verifyFailed": "فشل التحقق"
+      }
+    },
+    "ForgotPassword": {
+      "title": "استعادة كلمة المرور",
+      "description": "سنساعدك على استرجاع حسابك",
+      "emailLabel": "البريد الإلكتروني",
+      "sendLink": "إرسال رابط الاستعادة",
+      "rememberPassword": "تذكرت كلمة المرور؟",
+      "processing": "جاري المعالجة...",
+      "toastSuccess": "تم إرسال رابط إعادة تعيين كلمة المرور!",
+      "toastError": "فشل في إرسال الرابط"
+    },
+    "Signup": {
+      "errors": {
+        "invalidData": "خطأ في البيانات",
+        "invalidDataDesc": "يرجى تصحيح الأخطاء المشار إليها",
+        "termsRequired": "يجب الموافقة على الشروط والأحكام",
+        "termsRequiredDesc": "الرجاء قراءة والموافق على الشروط قبل المتابعة",
+        "registrationFailed": "فشل التسجيل",
+        "verificationFailed": "فشل التحقق",
+        "fullNameRequired": "الاسم الكامل مطلوب",
+        "emiratesIdRequired": "رقم الهوية مطلوب",
+        "emiratesIdLength": "رقم الهوية يجب أن يتكون من 15 رقم",
+        "emirateRequired": "الإمارة مطلوبة",
+        "areaRequired": "المنطقة مطلوبة",
+        "phoneRequired": "رقم الهاتف مطلوب",
+        "phoneInvalid": "رقم الهاتف غير صحيح",
+        "nationalityRequired": "الجنسية مطلوبة",
+        "emailRequired": "البريد الإلكتروني مطلوب",
+        "emailInvalid": "صيغة البريد الإلكتروني غير صحيحة",
+        "passwordRequired": "كلمة المرور مطلوبة",
+        "passwordLength": "كلمة المرور يجب أن تكون 8 أحرف على الأقل",
+        "passwordsMismatch": "كلمات المرور غير متطابقة",
+        "officeNameRequired": "اسم المكتب مطلوب",
+        "licenseRequired": "رقم الترخيص مطلوب",
+        "licenseFileRequired": "يجب رفع الملف",
+        "landlineRequired": "رقم الهاتف الثابت مطلوب",
+        "mobileRequired": "رقم الهاتف الجوال مطلوب",
+        "mobileInvalid": "رقم الهاتف الجوال غير صحيح",
+        "unsupportedFileType": "نوع ملف غير مدعوم",
+        "usePdfOrJpg": "يرجى رفع ملف PDF أو صورة JPG"
+      },
+      "Kafeel": {
+        "title": "إنشاء حساب كفيل",
+        "subtitle": "ابدأ رحلتك معنا اليوم",
+        "stepOf": "الخطوة {current} من {total}",
+        "next": "التالي",
+        "prev": "السابق",
+        "register": "إنشاء الحساب",
+        "confirmAndFinish": "تأكيد وإنھاء",
+        "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+        "steps": {
+          "1": "البيانات الأساسية",
+          "2": "الموقع والمنطقة",
+          "3": "تفاصيل التواصل",
+          "4": "أمان الحساب",
+          "5": "تأكيد البريد الإلكتروني"
+        },
+        "fields": {
+          "fullName": "الاسم الكامل",
+          "emiratesId": "رقم الهوية الإماراتية",
+          "emiratesIdHint": "يجب أن يتكون من 15 رقم",
+          "emirate": "الإمارة",
+          "selectEmirate": "اختر الإمارة",
+          "area": "المنطقة",
+          "phone": "رقم الهاتف",
+          "nationality": "الجنسية",
+          "selectNationality": "اختر الجنسية",
+          "bankAccount": "رقم الحساب البنكي (اختياري)",
+          "email": "البريد الإلكتروني",
+          "password": "كلمة المرور",
+          "confirmPassword": "تأكيد كلمة المرور",
+          "showPassword": "عرض كلمة المرور",
+          "terms": "أوافق على الشروط والأحكام وسياسة الاستخدام",
+          "verificationCode": "أدخل الرمز المرسل إلى {email}",
+          "toastVerificationSent": "تم إرسال رمز التحقق",
+          "toastSignupSuccess": "تم التسجيل بنجاح!",
+          "toastVerificationSuccess": "تم التحقق بنجاح!"
+        }
+      },
+      "Office": {
+        "title": "إنشاء حساب مكتب توظيف",
+        "subtitle": "انضم إلى آلاف المكاتب الناجحة",
+        "stepOf": "الخطوة {current} من {total}",
+        "next": "التالي",
+        "prev": "السابق",
+        "register": "إنشاء الحساب",
+        "confirmAndFinish": "تأكيد وإنھاء",
+        "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+        "steps": {
+          "1": "معلومات المكتب",
+          "2": "بيانات التواصل",
+          "3": "أمان الحساب",
+          "4": "تأكيد البريد الإلكتروني"
+        },
+        "fields": {
+          "officeName": "اسم المكتب",
+          "licenseNumber": "رقم الترخيص",
+          "uploadLicense": "رفع الترخيص (PDF أو JPG)",
+          "clickToUpload": "اضغط لرفع الملف",
+          "landline": "رقم الهاتف الثابت",
+          "mobile": "رقم الهاتف الجوال",
+          "email": "البريد الإلكتروني",
+          "password": "كلمة المرور",
+          "confirmPassword": "تأكيد كلمة المرور",
+          "showPassword": "عرض كلمة المرور",
+          "terms": "أوافق على الشروط والأحكام وسياسة الاستخدام",
+          "verificationCode": "أدخل الرمز المرسل إلى {email}",
+          "toastVerificationSent": "تم إرسال رمز التحقق",
+          "toastSignupSuccess": "تم التسجيل بنجاح!",
+          "toastVerificationSuccess": "تم التحقق بنجاح!"
+        }
+      }
+    }
+  },
+  "Dashboard": {
+    "Sidebar": {
+      "dashboard": "لوحة التحكم",
+      "bookings": "الحجوزات",
+      "profile": "الملف الشخصي",
+      "messages": "الرسائل",
+      "officeLabel": "مكتب توظيف",
+      "sponsorLabel": "الكفيل",
+      "sahel": "ساهِل",
+      "logoText": "س",
+      "sendFeedback": "أرسل ملاحظاتك",
+      "billing": "الفواتير والاشتراك",
+      "notifications": "الإشعارات",
+      "logout": "تسجيل الخروج",
+      "billingOnlyOffices": "إدارة الفوترة متاحة للمكاتب فقط",
+      "billingError": "فشل في فتح إدارة الفوترة"
+    },
+    "KafalaTransfer": {
+      "title": "نقل الكفالة",
+      "subtitle": "نربط بين الكفلاء والعمالة المنزلية لتسهيل عملية نقل الكفالة بكل شفافية وموثوقية.",
+      "navbar": {
+        "brand": "ساهل",
+        "home": "الرئيسية",
+        "account": "حسابي",
+        "login": "تسجيل الدخول",
+        "logout": "تسجيل الخروج",
+        "menu": "القائمة",
+        "kafala": "نقل الكفالة"
+      },
+      "owner": {
+        "activeRequests": "طلباتي النشطة",
+        "manageDescription": "أدير طلبات نقل الكفالة الخاصة بك باستخدام روابط التعديل المحفوظة",
+        "addNew": "إضافة طلب جديد",
+        "myTransferRequests": "طلباتي للتحويل",
+        "expired": "منتهي الصلاحية",
+        "unlisted": "غير مدرج",
+        "actions": {
+          "unlist": "إلغاء الإدراج",
+          "relist": "إعادة الإدراج",
+          "completePayment": "إتمام الدفع لنشر الطلب",
+          "edit": "تعديل",
+          "delete": "حذف"
+        }
+      },
+      "addSection": {
+        "title": "هل ترغب في إضافة طلب نقل كفالة؟",
+        "description": "أضف طلبك الآن وستحصل على رابط خاص لتعديل طلبك في أي وقت",
+        "button": "إضافة طلب جديد"
+      },
+      "visitor": {
+        "title": "طلبات نقل كفالة",
+        "description": "عرض منظم لطلبات نقل الكفالة مع تواصل مباشر دون وساطة",
+        "filters": {
+          "searchPlaceholder": "ابحث بالاسم أو المهارات...",
+          "profession": "المهنة",
+          "allProfessions": "كل المهن",
+          "gender": "الجنس",
+          "sortBy": "الترتيب",
+          "reset": "إعادة تعيين",
+          "all": "الكل",
+          "male": "ذكر",
+          "female": "أنثى",
+          "sortOptions": {
+            "newest": "الأحدث إضافة",
+            "oldest": "الأقدم إضافة",
+            "ageAsc": "الأصغر سناً",
+            "ageDesc": "الأكبر سناً",
+            "expirySoon": "ينتهي قريباً",
+            "mostTime": "الأكثر وقتاً متبقياً"
+          }
+        },
+        "resultsCount": "عدد النتائج",
+        "emptyState": "لا يوجد عمال متاحون حالياً في هذه القائمة"
+      },
+      "workerCard": {
+        "years": "سنة",
+        "skills": "المهارات:",
+        "contact": "تواصل",
+        "details": "التفاصيل",
+        "remainingDays": "أيام متبقية",
+        "endsToday": "ينتهي اليوم"
+      },
+      "workerDetails": {
+        "title": "تفاصيل العامل",
+        "name": "الاسم",
+        "age": "العمر",
+        "gender": "الجنس",
+        "profession": "مجال العمل",
+        "skills": "المهارات",
+        "transferInfo": {
+          "title": "معلومات التحويل",
+          "reason": "سبب طلب نقل الكفالة"
+        },
+        "displayInfo": {
+          "title": "معلومات العرض",
+          "remainingTime": "الوقت المتبقي للعرض",
+          "remainingDays": "{days} يوم",
+          "footer": "حتى انتهاء فترة عرض هذا العامل"
+        },
+        "displayDate": "تاريخ بدء العرض",
+        "expiryDate": "تاريخ انتهاء العرض",
+        "contactNumber": "رقم التواصل",
+        "copyButton": "نسخ الرقم",
+        "closeButton": "إغلاق"
+      },
+      "addForm": {
+        "title": "إضافة بيانات عامل",
+        "editTitle": "تعديل بيانات العامل",
+        "worker": "عامل",
+        "delete": "حذف",
+        "currency": "درهم",
+        "totalRequired": "إجمالي المبلغ المطلوب:",
+        "saveChanges": "حفظ التغييرات",
+        "completeAndPay": "إكمال والانتقال للدفع",
+        "cancel": "إلغاء",
+        "deleteRequest": "حذف الطلب",
+        "fields": {
+          "name": "الاسم الكامل",
+          "namePlaceholder": "أدخل الاسم الكامل",
+          "age": "العمر",
+          "agePlaceholder": "عمر العامل",
+          "gender": "الجنس",
+          "genderPlaceholder": "اختر الجنس",
+          "profession": "المهنة",
+          "professionPlaceholder": "مثال: عاملة منزلية، سائق",
+          "nationality": "الجنسية",
+          "nationalityPlaceholder": "اختر الجنسية",
+          "currentStatus": "الحالة الحالية",
+          "currentStatusPlaceholder": "اختر الحالة",
+          "statusOptions": {
+            "onMySponsorship": "على كفالتي",
+            "suspended": "موقوفة عن العمل",
+            "contractExpired": "منتهية عقد",
+            "readyForTransfer": "جاهزة لنقل الكفالة"
+          },
+          "skills": "المهارات",
+          "skillsPlaceholder": "الطبخ، التنظيف، إلخ (مفصولة بفاصلة)",
+          "profilePicture": "الصورة الشخصية",
+          "clickToChange": "اضغط لتغيير الصورة",
+          "clickOrDrag": "اضغط أو اسحب لرفع الصورة",
+          "reasons": "أسباب نقل الكفالة",
+          "reasonsPlaceholder": "لماذا ترغب في نقل الكفالة؟",
+          "durationPackage": "باقة مدة العرض",
+          "cannotEdit": "(لا يمكن التعديل)",
+          "durationPlaceholder": "اختر المدة",
+          "startDate": "تاريخ بدء العرض",
+          "contactNumber": "رقم التواصل (واتساب/اتصال)",
+          "contactPlaceholder": "05xxxxxxxx"
+        },
+        "packages": {
+          "1day": "عرض لمدة يوم واحد",
+          "3day": "عرض لمدة 3 أيام",
+          "7day": "عرض لمدة أسبوع (7 أيام)"
+        },
+        "errors": {
+          "fillRequired": "يرجى تعبئة جميع الحقول المطلوبة",
+          "validPhone": "يرجى إدخال رقم هاتف صحيح (مثال: 05xxxxxxxx)"
+        }
+      },
+      "legalModal": {
+        "title": "إقرار قانوني – نقل الكفالة",
+        "p1": "يقرّ المستخدم بصحة البيانات والمستندات المقّدمة ويتحمل كامل المسؤولية القانونية عنها، ويُدرك أن دور المنصة يقتصر على التنظيم والعرض الرقمي فقط، ولا تضمن إتمام نقل الكفالة أو الموافقات النظامية ذات الصلة. كما لا تتحمل المنصة أي مسؤولية عن التأخير أو النزاعات بين الأطراف.",
+        "p2": "تُعد الرسوم المدفوعة غير قابلة للاسترداد، ويحق للمنصة إلغاء أو تعليق الطلب في حال إساءة الاستخدام أو مخالفة الأنظمة، ويقتصر أي التزام محتمل – إن وجد – على قيمة الرسوم المدفوعة فقط.",
+        "button": "أوافق على الإقرار"
+      },
+      "dialogs": {
+        "confirmDelete": {
+          "title": "هل تريد حذف هذا العامل؟",
+          "description1": "سيتم حذف",
+          "description2": "بشكل دائم من نظامك. لا يمكن التراجع عن هذا الإجراء."
+        },
+        "confirmUnlist": {
+          "title": "هل تريد إلغاء إدراج هذا العامل؟",
+          "description1": "سيتم إخفاء",
+          "description2": "من قائمة العمال المتاحة. يمكنك إعادة الإدراج لاحقاً."
+        },
+        "confirmRelist": {
+          "title": "هل تريد إعادة إدراج هذا العامل؟",
+          "description1": "سيتم إظهار",
+          "description2": "في قائمة العمال المتاحة."
+        },
+        "success": {
+          "title": "تم إنشاء طلبك بنجاح!",
+          "description": "احفظ هذا الرابط للتمكن من تعديل طلبك في أي وقت.",
+          "paymentReminder": "يجب إتمام الدفع ليتم نشر طلبك للعامة.",
+          "copyButton": "نسخ رابط التعديل",
+          "payButton": "الانتقال للدفع (نشر الطلب)",
+          "autoSaved": "تم حفظ الرابط تلقائياً في متصفحك",
+          "legalAgree": "أوافق على الإقرار القانوني وشروط نقل الكفالة"
+        }
+      },
+      "messages": {
+        "linkCopied": "تم نسخ الرابط!",
+        "fetchFailed": "فشل تحميل البيانات",
+        "invalidLink": "الرابط غير صالح أو انتهت صلاحيته",
+        "tokenNotFound": "رمز التعديل غير موجود. لا يمكن تعديل هذا المنشور.",
+        "updateSuccess": "تم تحديث الطلب بنجاح",
+        "updateFailed": "فشل تحديث الطلب",
+        "createSuccess": "تم إنشاء الطلب بنجاح",
+        "createFailed": "فشل إنشاء الطلب",
+        "deleteSuccess": "تم حذف الطلب بنجاح",
+        "unlistSuccess": "تم إلغاء إدراج الطلب",
+        "relistSuccess": "تم إعادة إدراج الطلب",
+        "actionFailed": "فشل تنفيذ العملية. قد تحتاج لتسجيل الدخول أو استخدام رابط التعديل الصحيح.",
+        "loading": "جاري التحميل...",
+        "paymentFailed": "فشل بدء عملية الدفع. يرجى المحاولة مرة أخرى."
+      }
+    },
+    "Messages": {
+      "title": "الرسائل",
+      "searchPlaceholder": "البحث في المحادثات",
+      "loading": "جاري تحميل الرسائل...",
+      "noConversations": "لا توجد محادثات بعد",
+      "startHint": "ابدأ محادثة عن طريق تصفح المكاتب أو العمالة وإرسال رسالة لهم.",
+      "backToDashboard": "العودة إلى لوحة التحكم",
+      "yesterday": "أمس",
+      "roles": {
+        "office": "مكتب التوظيف",
+        "sponsor": "كفيل"
+      },
+      "writePlaceholder": "اكتب رسالة...",
+      "viewProfile": "عرض الملف الشخصي",
+      "sharedFiles": "الملفات المشتركة",
+      "noSharedFiles": "لا توجد ملفات مشتركة",
+      "linkCopied": "تم نسخ الرقم بنجاح"
+    },
+    "Notifications": {
+      "title": "الإشعارات",
+      "subtitle": "كن على اطلاع بأحدث التنبيهات والرسائل.",
+      "loading": "جارٍ تحميل الإشعارات...",
+      "markAllRead": "وضع علامة على الكل كمقروء",
+      "noNotifications": "لا توجد إشعارات بعد",
+      "viewDetails": "عرض التفاصيل",
+      "markRead": "وضع علامة كمقروء",
+      "messages": {
+        "fetchFailed": "فشل في جلب الإشعارات",
+        "markReadFailed": "فشل في وضع علامة كمقروء",
+        "markAllReadSuccess": "تم وضع علامة على جميع الإشعارات كمقروءة",
+        "markAllReadFailed": "فشل في وضع علامة على الكل كمقروء"
+      }
+    },
+    "Office": {
+      "dashboardTitle": "لوحة التحكم",
+      "dashboardSubtitle": "نظرة عامة على نشاط المكتب",
+      "addNewMaid": "إضافة عاملة جديدة",
+      "maidsTitle": "العاملات",
+      "stats": {
+        "activeMaids": "العاملات النشطات",
+        "pendingBookings": "الحجوزات المعلقة",
+        "cancelledBookings": "الحجوزات الملغية",
+        "completedContracts": "العقود المكتملة",
+        "totalMaids": "إجمالي العاملات"
+      }
+    },
+    "components": {
+      "MaidsTable": {
+        "status": {
+          "AVAILABLE": "متاحة",
+          "BOOKED": "محجوزة",
+          "CONTRACTED": "متعاقد عليها",
+          "RETURNED": "مرتجعة"
+        },
+        "columns": {
+          "id": "الرقم التعريفي",
+          "name": "الاسم",
+          "nationality": "الجنسية",
+          "status": "الحالة",
+          "age": "العمر",
+          "actions": "الإجراءات"
+        },
+        "loading": "جاري التحميل...",
+        "noMaids": "لا توجد عاملات حالياً",
+        "actions": {
+          "edit": "تعديل",
+          "delete": "حذف",
+          "deleting": "جارٍ الحذف..."
+        },
+        "messages": {
+          "deleteConfirm": "هل أنت متأكد من حذف هذه العاملة؟",
+          "deleteFailed": "فشل حذف العاملة"
+        }
+      },
+      "SubscriptionCard": {
+        "title": "خطة الاشتراك",
+        "badges": {
+          "trial": "فترة تجريبية",
+          "active": "نشط",
+          "expired": "منتهي"
+        },
+        "descriptions": {
+          "trial": "استمتع بجميع المميزات خلال الفترة التجريبية المجانية",
+          "monthly": "اشتراك شهري - 99 درهم"
+        },
+        "daysRemainingTrial": "الأيام المتبقية من التجربة",
+        "daysRemaining": "الأيام المتبقية",
+        "daySingular": "يوم",
+        "dayPlural": "أيام",
+        "expiredTitle": "انتهت صلاحية اشتراكك",
+        "expiredDesc": "يرجى تجديد الاشتراك للاستمرار في استخدام المنصة",
+        "trialUpsell": "اشترك الآن بـ 99 درهم شهرياً للاستمرار بعد انتهاء التجربة",
+        "buttons": {
+          "subscribe": "اشترك الآن - 99 درهم/شهر",
+          "loading": "جاري التحميل...",
+          "manageBilling": "إدارة الفوترة"
+        },
+        "messages": {
+          "failedStart": "فشل في بدء عملية الاشتراك",
+          "failedBilling": "فشل في فتح إدارة الفوترة"
+        }
+      },
+      "WelcomeDialog": {
+        "title": "أهلاً وسهلاً",
+        "desc1": "منصة ساهل تدعم مكاتب الاستقدام من خلال نظام واضح منظم وسهل الإدارة",
+        "desc2": "نحن سعداء بانضمامك إلى منصة ساهل. يمكنك الآن البدء في إضافة العاملات وإدارة مكتبك بكل سهولة.",
+        "startNow": "ابدأ الآن"
+      },
+      "NationalityChart": {
+        "title": "احصائية الجنسيات",
+        "unknown": "غير معروف",
+        "loading": "جاري التحميل..."
+      },
+      "BookingStatusChart": {
+        "title": "حالة الحجوزات",
+        "noData": "لا توجد بيانات حجوزات",
+        "status": {
+          "RESERVED": "محجوز",
+          "CONFIRMED_TRIAL": "تحت التجربة",
+          "PROCESSED_FOR_VISA": "تحت الإجراء",
+          "COMPLETED": "مكتمل",
+          "CANCELLED": "ملغى",
+          "RETURNED": "مسترجع",
+          "REPLACED": "مستبدل",
+          "EXPIRED": "منتهي"
+        }
+      },
+      "FeedbackModal": {
+        "title": "أرسل ملاحظاتك",
+        "description": "نود أن نسمع ما الذي سار بشكل جيد أو كيف يمكننا تحسين تجربة المنتج.",
+        "placeholder": "ملاحظاتك...",
+        "ratingRequired": "يرجى اختيار تقييم",
+        "messageRequired": "يرجى كتابة ملاحظاتك",
+        "success": "تم إرسال ملاحظاتك بنجاح",
+        "error": "حدث خطأ أثناء إرسال الملاحظات",
+        "cancel": "إلغاء",
+        "send": "إرسال",
+        "sending": "جاري الإرسال..."
+      },
+      "SubscriptionGuard": {
+        "expiredTitle": "انتهت صلاحية الاشتراك",
+        "expiredDesc": "يرجى تجديد اشتراكك للاستمرار في استخدام جميع مميزات المنصة",
+        "price": "99 درهم",
+        "period": "شهرياً",
+        "benefits": {
+          "unlimitedWorkers": "إضافة عدد غير محدود من العاملات",
+          "bookingMessages": "استقبال الحجوزات والمراسلات",
+          "dashboard": "لوحة تحكم متكاملة",
+          "searchResults": "الظهور في نتائج البحث"
+        },
+        "subscribeBtn": "اشترك الآن",
+        "subscribing": "جاري التحميل...",
+        "failedStart": "فشل في بدء عملية الاشتراك"
+      },
+      "PaymentModal": {
+        "toastLoadError": "فشل في تحميل ملخص الدفع",
+        "toastCreateError": "فشل في إنشاء عملية الدفع",
+        "toastTermsError": "يرجى الموافقة على جميع الشروط والأحكام"
+      },
+      "RefundModal": {
+        "toastReasonRequired": "يرجى إدخال سبب الإرجاع",
+        "toastBankInfoRequired": "يرجى إدخال جميع بيانات الحساب البنكي",
+        "toastCreateError": "فشل في إنشاء طلب الاسترداد"
+      },
+      "StripeOnboarding": {
+        "toastStartError": "فشل في بدء عملية التسجيل"
+      }
+    },
+    "OfficeBookings": {
+      "title": "الحجوزات",
+      "subtitle": "إدارة ومتابعة حجوزات المكتب",
+      "exportData": "تصدير البيانات",
+      "filterTitle": "تصفية الحجوزات",
+      "searchPlaceholder": "ابحث عن عاملة أو كفيل...",
+      "statusPlaceholder": "اختر الحالة",
+      "allStatuses": "جميع الحالات",
+      "sortPlaceholder": "ترتيب حسب",
+      "sorting": {
+        "newest": "الأحدث أولاً",
+        "oldest": "الأقدم أولاً",
+        "salaryHigh": "الراتب الأعلى",
+        "salaryLow": "الراتب الأقل"
+      },
+      "allBookingsTitle": "جميع الحجوزات",
+      "totalBookings": "إجمالي الحجوزات",
+      "loading": "جاري تحميل الحجوزات...",
+      "noBookings": "لا توجد حجوزات مطابقة",
+      "notAvailable": "غير متوفر",
+      "currency": "درهم",
+      "columns": {
+        "maid": "العاملة",
+        "sponsor": "الكفيل",
+        "bookingDate": "تاريخ الحجز",
+        "salary": "الراتب",
+        "payment": "الدفع",
+        "status": "الحالة",
+        "actions": "الإجراءات"
+      },
+      "status": {
+        "RESERVED": "محجوز",
+        "CONFIRMED_TRIAL": "تجربة مؤكدة",
+        "PROCESSED_FOR_VISA": "تحت المعالجة",
+        "COMPLETED": "مكتمل",
+        "CANCELLED": "ملغي",
+        "RETURNED": "مرتجع",
+        "REPLACED": "مستبدل",
+        "EXPIRED": "منتهي"
+      },
+      "messages": {
+        "deleteConfirm": "هل أنت متأكد من حذف هذا الحجز من قائمتك؟ لا يمكن التراجع عن هذه العملية.",
+        "deleteSuccess": "تم حذف الحجز من قائمتك بنجاح",
+        "deleteFailed": "فشل حذف الحجز"
+      }
+    },
+    "NewMaid": {
+      "titles": {
+        "new": "إضافة ملف عاملة جديد",
+        "edit": "تعديل ملف العاملة",
+        "newSubtitle": "أدخل بيانات العاملة وقم برفع الصور والفيديو التعريفي",
+        "editSubtitle": "تحديث بيانات العاملة وقم بإضافة صور جديدة إن رغبت",
+        "maidType": "نوع العاملة",
+        "selectMaidType": "اختر نوع العاملة التي تريد إضافتها",
+        "personalDetails": "البيانات الشخصية",
+        "professionalInfo": "المعلومات المهنية",
+        "pricingInfo": "معلومات التسعير",
+        "deliveryInfo": "معلومات التوصيل",
+        "abroadMaidInfo": "معلومات الاستقدام من الخارج",
+        "mediaUploads": "تحميل الوسائط"
+      },
+      "types": {
+        "local": "خادمة من داخل الدولة",
+        "localDesc": "عاملة متواجدة حالياً داخل الدولة وجاهزة للعمل",
+        "abroad": "خادمة من خارج الدولة",
+        "abroadDesc": "عاملة يتم استقدامها من الخارج (تتطلب تأشيرة)"
+      },
+      "fields": {
+        "fullName": "الاسم الكامل",
+        "fullNamePlaceholder": "أدخل الاسم الكامل للعاملة",
+        "nationality": "الجنسية",
+        "nationalityPlaceholder": "أدخل الجنسية",
+        "religion": "الديانة",
+        "religionPlaceholder": "اختر الديانة",
+        "religions": {
+          "muslim": "مسلم",
+          "christian": "مسيحي",
+          "hindu": "هندوسي",
+          "buddhist": "بوذي",
+          "other": "أخرى"
+        },
+        "age": "العمر",
+        "agePlaceholder": "مثال: 28",
+        "referenceNumber": "رقم تعريف العاملة (ID)",
+        "referenceNumberPlaceholder": "أدخل رقم التعريف الخاص بالعاملة (اختياري)",
+        "referenceNumberDesc": "هذا الرقم خاص بالمكتب للتعرف على العاملة داخلياً.",
+        "experienceLevel": "المستوى المهني",
+        "experienceLevelPlaceholder": "اختر المستوى المهني",
+        "levels": {
+          "beginner": "مبتدئة",
+          "intermediate": "متوسطة",
+          "advanced": "متقدمة",
+          "expert": "خبيرة"
+        },
+        "supervisorName": "اسم الموظف المسؤول",
+        "supervisorNamePlaceholder": "أدخل اسم الموظف المسؤول",
+        "supervisorPhone": "رقم هاتف المشرف",
+        "supervisorPhonePlaceholder": "مثال: +971501234567",
+        "skills": "المهارات",
+        "availableSkills": {
+          "cooking": "الطبخ",
+          "cleaning": "التنظيف",
+          "babysitting": "رعاية الأطفال",
+          "elderlyCare": "رعاية المسنين",
+          "ironing": "الكي",
+          "sewing": "الحياكة",
+          "driving": "قيادة السيارة",
+          "gardening": "العناية بالحدائق"
+        },
+        "previousExperience": "الخبرات السابقة",
+        "addExperience": "إضافة خبرة",
+        "country": "الدولة",
+        "countryPlaceholder": "اختر الدولة",
+        "countries": {
+          "uae": "الإمارات",
+          "saudi": "السعودية",
+          "kuwait": "الكويت",
+          "qatar": "قطر",
+          "bahrain": "البحرين",
+          "oman": "عُمان",
+          "jordan": "الأردن",
+          "lebanon": "لبنان",
+          "egypt": "مصر",
+          "other": "دول أخرى"
+        },
+        "yearsCount": "عدد السنوات",
+        "yearsPlaceholder": "مثال: 3",
+        "deleteExperience": "حذف الخبرة",
+        "noExperienceAdded": "لم يتم إضافة أي خبرات بعد",
+        "addFirstExperience": "إضافة أول خبرة"
+      },
+      "pricing": {
+        "monthlySalary": "الراتب الشهري (درهم)",
+        "salaryPlaceholder": "مثال: 1500",
+        "totalOfficeFee": "اجمالي رسوم استقدام العاملة (درهم)",
+        "feePlaceholder": "مثال: 5000",
+        "trialDays": "فترة التجربة (أيام)",
+        "trialDaysPlaceholder": "مثال: 30",
+        "trialFee": "رسوم فترة التجربة (درهم)",
+        "trialFeePlaceholder": "مثال: 500",
+        "collectAdvance": "هل ترغب في تحصيل دفعة مقدمة (مبلغ الضمان)؟",
+        "collectAdvanceYesDesc": "سيتم تحديد مبلغ الدفعة المقدمة ليقوم العميل بدفعه عند الحجز.",
+        "collectAdvanceNoDesc": "لن يتم طلب أي دفعة مقدمة عند الحجز (القيمة الافتراضية 0).",
+        "guaranteeAmount": "الدفعة المقدمة (درهم)",
+        "guaranteePlaceholder": "مثال: 1000",
+        "guaranteeDesc": "المبلغ الذي سيتم تحصيله الآن من العميل (مبلغ الضمان)",
+        "vatRate": "الضريبة %",
+        "vatPlaceholder": "مثال: 5",
+        "vatDesc": "نسبة الضريبة المضافة (مطلوب عند تحصيل كامل المبلغ)",
+        "officeFeeLabel": "رسوم الاستقدام:",
+        "currency": "درهم",
+        "vatValueLabel": "قيمة الضريبة",
+        "totalAmountLabel": "إجمالي المبلغ:",
+        "advanceRequiredLabel": "الدفعة المقدمة (المطلوبة الآن):",
+        "remainingAmountLabel": "المبلغ المتبقي:"
+      },
+      "delivery": {
+        "deliveryFeeSame": "رسوم التوصيل - نفس المنطقة (درهم)",
+        "deliveryFeeSamePlaceholder": "مثال: 100",
+        "deliveryFeeDifferent": "رسوم التوصيل - خارج المنطقة (درهم)",
+        "deliveryFeeDifferentPlaceholder": "مثال: 200",
+        "deliveryDuration": "مدة التوصيل المتوقعة (أيام)",
+        "deliveryDurationPlaceholder": "مثال: 3"
+      },
+      "abroad": {
+        "abroadMaidInfoDesc": "هذه الحقول مطلوبة للعاملات القادمات من خارج الدولة",
+        "visaPrice": "سعر التأشيرة (درهم)",
+        "visaPricePlaceholder": "مثال: 3000",
+        "visaPriceDesc": "تكلفة استخراج تأشيرة العمل للعاملة"
+      },
+      "media": {
+        "mediaUploadsAlert": "لأفضل تجربة عرض، يفضل استخدام صور بأبعاد 800x600 بكسل وفيديو بجودة عالية.",
+        "photosLabel": "الصور",
+        "of": "من",
+        "uploaded": "تم تحميلها",
+        "clickOrDrag": "انقر لتحميل أو اسحب وأفلت",
+        "photoFormat": "SVG, PNG, JPG أو GIF (أقصى 800×400 بكسل)",
+        "videoLabel": "فيديو تعريفي (10 ثواني)",
+        "videoFormat": "MP4, MOV (أقصى 10 ثوان)",
+        "identityDoc": "وثيقة الهوية",
+        "clickToUploadIdentity": "انقر لتحميل وثيقة الهوية",
+        "docFormat": "PDF, JPG, PNG (أقصى 5 ميجابايت)",
+        "viewCurrentIdentity": "عرض وثيقة الهوية الحالية",
+        "cvDoc": "السيرة الذاتية (CV)",
+        "clickToUploadCv": "انقر لتحميل السيرة الذاتية",
+        "viewCurrentCv": "عرض السيرة الذاتية الحالية"
+      },
+      "actions": {
+        "cancel": "إلغاء",
+        "saving": "جاري الحفظ...",
+        "save": "حفظ الملف"
+      },
+      "messages": {
+        "maxPhotosLimit": "يمكنك تحميل {remainingSlots} صور فقط",
+        "photoTooLarge": "حجم الصورة {name} كبير جداً",
+        "videoTooLarge": "حجم الفيديو كبير جداً",
+        "docTooLarge": "حجم الوثيقة كبير جداً",
+        "cvTooLarge": "حجم السيرة الذاتية كبير جداً",
+        "loadFailed": "فشل تحميل بيانات العاملة",
+        "saveFailed": "حدث خطأ أثناء حفظ البيانات",
+        "guaranteeExceedsFee": "الدفعة المقدمة لا يمكن أن تتجاوز رسوم الاستقدام ({max} درهم)",
+        "loading": "جاري التحميل..."
+      }
+    },
+    "OfficeProfile": {
+      "title": "الملف الشخصي للمكتب",
+      "subtitle": "قم بتحديث معلومات مكتبك لتظهر للعملاء",
+      "verification": {
+        "success": "تم إرسال طلب التوثيق بنجاح",
+        "failed": "فشل إرسال طلب التوثيق",
+        "unknownError": "حدث خطأ ما",
+        "hours": "ساعة",
+        "accountNotVerified": "حسابك غير موثق",
+        "notVerifiedDesc": "لن تظهر عاملاتك للكفلاء حتى يتم توثيق الحساب. يرجى التأكد من إكمال جميع البيانات ورفع وثيقة الترخيص (الرخصة التجارية) ليتم مراجعتها من قبل الإدارة وتفعيل حسابك.",
+        "accountVerified": "حسابك موثق ونشط",
+        "verifiedDesc": "يمكنك الآن إضافة العاملات وسيظهرن للكفلاء في نتائج البحث.",
+        "requestVerificationBtn": "طلب توثيق الحساب",
+        "requestVerificationConfirmTitle": "طلب توثيق الحساب",
+        "requestVerificationConfirmDesc": "هل أنت متأكد من أنك قمت بإكمال جميع بيانات الملف الشخصي ورفع رخصة المكتب؟ سيتم إرسال طلبك للمراجعة من قبل الإدارة.",
+        "cancel": "إلغاء",
+        "sending": "جاري الإرسال...",
+        "requestSent": "تم الطلب (متبقي {time})"
+      },
+      "form": {
+        "logoSection": {
+          "title": "شعار المكتب",
+          "uploadNewLogo": "رفع شعار جديد",
+          "maxSizeLabel": "الحجم الأقصى: 5 ميجابايت",
+          "maxSizeDesc": "الحجم الأقصى المسموح به 5 ميجابايت",
+          "imageTooLarge": "حجم الصورة كبير جداً"
+        },
+        "basicInfo": {
+          "title": "المعلومات الأساسية",
+          "officeName": "اسم المكتب",
+          "officeNamePlaceholder": "اسم المكتب",
+          "licenseNumber": "رقم الترخيص",
+          "licenseNumberPlaceholder": "رقم الترخيص",
+          "licenseDocument": "وثيقة الترخيص",
+          "licenseFile": "ملف الترخيص",
+          "viewFile": "عرض الملف",
+          "allowedFormats": "صيغ الملفات المسموحة: PDF, JPG, PNG",
+          "landlineNumber": "رقم الهاتف الثابت",
+          "landlineNumberPlaceholder": "رقم الهاتف الثابت",
+          "mobileNumber": "رقم الهاتف الجوال",
+          "mobileNumberPlaceholder": "رقم الهاتف الجوال"
+        },
+        "aboutOffice": {
+          "title": "نبذة عن المكتب",
+          "officeFeatures": "1. مميزات المكتب",
+          "officeFeaturesPlaceholder": "اكتب مميزات المكتب هنا...",
+          "whyUs": "2. لماذا نحن؟",
+          "whyUsPlaceholder": "لماذا يجب اختيارنا؟",
+          "whatDistinguishesUs": "3. ما الذي يميزنا؟",
+          "whatDistinguishesUsPlaceholder": "ما الذي يجعلنا مختلفين؟",
+          "customerCommitment": "4. التزامنا تجاه العملاء",
+          "customerCommitmentPlaceholder": "التزامنا تجاه عملائنا...",
+          "performanceStandards": "5. معايير الأداء لدينا",
+          "performanceStandardsPlaceholder": "معايير الجودة والأداء..."
+        },
+        "location": {
+          "title": "الموقع الجغرافي",
+          "emirate": "الإمارة",
+          "selectEmirate": "اختر الإمارة",
+          "emirates": {
+            "abudhabi": "أبوظبي",
+            "dubai": "دبي",
+            "sharjah": "الشارقة",
+            "ajman": "عجمان",
+            "ummalquwain": "أم القيوين",
+            "rasalkhaimah": "رأس الخيمة",
+            "fujairah": "الفجيرة"
+          },
+          "area": "المنطقة",
+          "areaPlaceholder": "مثال: المرور، الخالدية...",
+          "street": "الشارع",
+          "streetPlaceholder": "اسم الشارع",
+          "googleMapLink": "رابط جوجل ماب (Google Map)",
+          "googleMapLinkPlaceholder": "https://maps.google.com/..."
+        },
+        "policies": {
+          "title": "الشروط والسياسات",
+          "contractTerms": "شروط التعاقد مع المساعدات المنزلية",
+          "termsFile": "ملف الشروط",
+          "replacementPolicy": "سياسة الاستبدال والإرجاع",
+          "policyFile": "ملف السياسة",
+          "allowedFormats": "صيغ الملفات المسموحة: PDF, DOC, DOCX"
+        },
+        "banking": {
+          "title": "المعلومات البنكية",
+          "bankName": "اسم البنك",
+          "bankNamePlaceholder": "مثال: بنك أبوظبي الأول",
+          "bankAccountNumber": "رقم الحساب البنكي / IBAN",
+          "bankAccountNumberPlaceholder": "AE123456789012345678901",
+          "bankAccountDesc": "سيتم استخدام هذا الحساب لتحويل المبالغ من الكفلاء"
+        },
+        "whatsapp": {
+          "title": "التواصل عبر واتساب",
+          "whatsappNumber": "رقم واتساب",
+          "whatsappNumberPlaceholder": "+971501234567",
+          "whatsappNumberDesc": "أدخل الرقم مع رمز الدولة (مثال: +971501234567)",
+          "autoGeneratedLink": "الرابط المُنشأ تلقائياً:",
+          "whatsappDesc": "سيظهر زر واتساب للتواصل الفوري مع العملاء. يتم إنشاء الرابط تلقائياً من الرقم"
+        },
+        "actions": {
+          "saveChanges": "حفظ التغييرات",
+          "saving": "جاري الحفظ..."
+        }
+      },
+      "messages": {
+        "saveSuccess": "تم حفظ التغييرات بنجاح!",
+        "saveFailed": "فشل حفظ التغييرات",
+        "saveErrorDesc": "حدث خطأ أثناء الحفظ",
+        "fetchError": "فشل في تحميل البيانات"
+      }
+    },
+    "OfficeDetails": {
+      "messages": {
+        "fetchError": "فشل في تحميل بيانات المكتب",
+        "notFound": "المكتب غير موجود"
+      },
+      "header": {
+        "verified": "موثق",
+        "reviews": "تقييم",
+        "since": "منذ {year}",
+        "viewOnMap": "(عرض على الخريطة)",
+        "callOffice": "اتصل بالمكتب",
+        "sendMessage": "أرسل رسالة"
+      },
+      "about": {
+        "title": "عن المكتب",
+        "noDescription": "لا يوجد وصف متاح.",
+        "stats": {
+          "availableMaids": "عاملة متاحة",
+          "activeContracts": "عقد نشط",
+          "successRate": "نسبة النجاح"
+        }
+      },
+      "latestMaids": {
+        "title": "أحدث العاملات",
+        "available": "متاحة",
+        "years": "سنوات",
+        "noMaids": "لا توجد عاملات متاحة حالياً"
+      },
+      "reviews": {
+        "title": "التقييمات",
+        "noReviews": "لا توجد تقييمات بعد"
+      },
+      "contact": {
+        "title": "معلومات التواصل",
+        "notAvailable": "غير متوفر"
+      },
+      "licenses": {
+        "title": "التراخيص والعضويات"
+      }
+    },
+    "Sponsor": {
+      "Home": {
+        "welcome": "أهلاً بك، {name}!",
+        "guest": "يا ضيف",
+        "subtitle": "اختر الطريقة المثالية للعثور على المساعدة المنزلية المناسبة لعائلتك",
+        "aiSearch": {
+          "title": "البحث الذكي",
+          "description": "توصيات ذكية ودقيقة",
+          "button": "ابدأ البحث الذكي"
+        },
+        "regularSearch": {
+          "title": "البحث التقليدي",
+          "description": "تحكم كامل في معايير البحث",
+          "button": "تصفح العاملات"
+        }
+      },
+      "AISearch": {
+        "steps": {
+          "family": {
+            "title": "تفاصيل الأسرة",
+            "description": "تساعدنا هذه البيانات على تقديم خيارات مناسبة لأسرتك"
+          },
+          "home": {
+            "title": "السكن",
+            "description": "نستخدم نوع السكن لعرض خيارات ملائمة لاحتياجاتك"
+          },
+          "service": {
+            "title": "الخدمة",
+            "description": "حّدد نوع الخدمة التي تناسب احتياجاتك "
+          }
+        },
+        "form": {
+          "familySize": {
+            "label": "كم عدد أفراد عائلتك؟",
+            "options": {
+              "small": "1-2 فرد",
+              "medium": "3-4 أفراد",
+              "large": "5+ أفراد"
+            }
+          },
+          "hasChildren": {
+            "label": "هل لديك أطفال؟",
+            "yes": "نعم",
+            "no": "لا"
+          },
+          "childrenAges": {
+            "label": "أعمار الأطفال",
+            "options": {
+              "age0_3": "0-3 سنوات",
+              "age4_6": "4-6 سنوات",
+              "age7_12": "7-12 سنة",
+              "age13_plus": "13+ سنة"
+            }
+          },
+          "homeType": {
+            "label": "نوع السكن",
+            "options": {
+              "villa": "فيلا",
+              "apartment": "شقة",
+              "penthouse": "بنتهاوس",
+              "townhouse": "تاون هاوس"
+            }
+          },
+          "specialNeeds": {
+            "label": "الاحتياجات الخاصة (اختياري)",
+            "options": {
+              "cooking": "الطبخ والطهي",
+              "childcare": "رعاية الأطفال",
+              "elderly": "رعاية المسنين",
+              "laundry": "غسل وكي الملابس",
+              "cleaning": "التنظيف العميق"
+            }
+          },
+          "additionalDetails": {
+            "label": "تفضيلات إضافية",
+            "placeholder": "اكتب أي تفاصيل أخرى تهمك، مثل الجنسية المفضلة، الديانة، أو اللغة..."
+          }
+        },
+        "buttons": {
+          "back": "السابق",
+          "next": "التالي",
+          "showResults": "عرض النتائج"
+        }
+      },
+      "Results": {
+        "loading": {
+          "msg1": "جاري تحليل تفضيلاتك...",
+          "msg2": "البحث عن أفضل العاملات المناسبات...",
+          "msg3": "مطابقة المهارات والخبرات...",
+          "msg4": "تجهيز النتائج النهائية...",
+          "subtext": "الذكاء الاصطناعي يعمل لإيجاد التطابق المثالي لك"
+        },
+        "errors": {
+          "noData": "لم يتم العثور على بيانات البحث",
+          "apiError": "حدث خطأ في الاتصال بخدمة الذكاء الاصطناعي"
+        },
+        "retry": "العودة للمحاولة مرة أخرى",
+        "header": {
+          "title": "النتائج الموصى بها بواسطة الذكاء الاصطناعي",
+          "subtitle": "وجدنا {count} عاملة مناسبة لاحتياجاتك",
+          "filteredBy": "(تم التصفية بناءً على: {nationalities}، العمر {minAge}-{maxAge}، الراتب {maxSalary})",
+          "anyNationality": "أي جنسية",
+          "notSpecified": "غير محدد",
+          "open": "مفتوح"
+        },
+        "noResults": {
+          "title": "لم يتم العثور على نتائج تطابق معاييرك تماماً.",
+          "button": "تعديل خيارات البحث"
+        },
+        "maidCard": {
+          "abroad": "الاستقدام من الخارج",
+          "matchScore": "التطابق: {score}%",
+          "fromOffice": "من {office}",
+          "years": "سنة",
+          "experience": "{count} سنوات خبرة",
+          "viewProfile": "عرض الملف الشخصي الكامل",
+          "bookNow": "احجز الآن"
+        }
+      },
+      "Bookings": {
+        "title": "حجوزاتي",
+        "subtitle": "إدارة ومتابعة جميع حجوزاتك",
+        "search": {
+          "placeholder": "ابحث بالاسم..."
+        },
+        "tabs": {
+          "all": "الكل",
+          "reserved": "محجوز",
+          "active": "نشط"
+        },
+        "empty": {
+          "loading": "جاري التحميل...",
+          "title": "لا توجد حجوزات",
+          "button": "ابدأ البحث"
+        },
+        "toast": {
+          "paymentSuccess": "تم الدفع بنجاح! سيتم تحديث حالة الحجز.",
+          "paymentCancelled": "تم إلغاء عملية الدفع",
+          "paymentComplete": "تم استكمال الدفع بنجاح! تم اعتماد العاملة.",
+          "cancelConfirm": "هل أنت متأكد من إلغاء الحجز؟",
+          "cancelSuccess": "تم إلغاء الحجز بنجاح",
+          "cancelFailed": "فشل إلغاء الحجز",
+          "deleteConfirm": "هل أنت متأكد من حذف هذا الحجز من قائمتك؟ لا يمكن التراجع عن هذه العملية.",
+          "deleteSuccess": "تم حذف الحجز بنجاح",
+          "deleteFailed": "فشل حذف الحجز",
+          "extendSuccess": "تم تمديد الحجز بنجاح",
+          "extendFailed": "فشل تمديد الحجز (قد يكون تم تمديده مسبقاً)",
+          "fillRequired": "يرجى تعبئة جميع الحقول المطلوبة",
+          "profileSuccess": "تم تحديث البيانات بنجاح",
+          "profileFailed": "فشل تحديث البيانات",
+          "ratingRequired": "يرجى اختيار التقييم",
+          "reviewSuccess": "شكراً لك! تم إرسال تقييمك بنجاح",
+          "reviewFailed": "حدث خطأ أثناء إرسال التقييم",
+          "approveSuccess": "تم اعتماد العاملة بنجاح! الدفع مكتمل مسبقاً.",
+          "approveFailed": "فشل في اعتماد العاملة"
+        },
+        "time": {
+          "expired": "منتهي",
+          "timeLeft": "{hours} ساعة و {minutes} دقيقة"
+        },
+        "card": {
+          "maidInfo": "معلومات العاملة",
+          "nationality": "الجنسية:",
+          "age": "العمر:",
+          "years": "سنة",
+          "experience": "الخبرة:",
+          "expYears": "سنوات",
+          "officeInfo": "معلومات المكتب",
+          "office": "المكتب:",
+          "fromAbroad": "استقدام من خارج الدولة",
+          "arrivalAfter": "الوصول بعد",
+          "deliveryWithin": "التوصيل خلال",
+          "days": "يوم",
+          "status": {
+            "trial": "فترة التجربة",
+            "completed": "مكتمل",
+            "reserved": "محجوز",
+            "returned": "تم الإرجاع",
+            "replaced": "تم الاستبدال",
+            "cancelled": "ملغي"
+          },
+          "paid": "مدفوع",
+          "currency": "درهم",
+          "depositPaid": "تم دفع الضمان",
+          "rateOffice": "تقييم المكتب",
+          "reviewed": "تم التقييم",
+          "expiresIn": "ينتهي الحجز خلال: ",
+          "actions": {
+            "contact": "تواصل مع المكتب",
+            "payDeposit": "دفع الدفعة المقدمة",
+            "cancel": "إلغاء",
+            "extend": "تمديد الحجز",
+            "approveCompleted": "اعتماد العاملة (الدفع مكتمل)",
+            "approvePay": "استكمال الدفع واعتماد العاملة",
+            "returnReplace": "إرجاع / استبدال",
+            "delete": "حذف من القائمة"
+          }
+        },
+        "modals": {
+          "review": {
+            "title": "تقييم المكتب",
+            "desc": "كيف كانت تجربتك مع مكتب {office}؟",
+            "clickToRate": "اضغط للتقييم",
+            "ratings": {
+              "excellent": "ممتاز",
+              "veryGood": "جيد جداً",
+              "good": "جيد",
+              "acceptable": "مقبول",
+              "bad": "سيء"
+            },
+            "commentLabel": "تعليقك (اختياري)",
+            "commentPlaceholder": "شاركنا تفاصيل تجربتك...",
+            "cancel": "إلغاء",
+            "submitting": "جاري الإرسال...",
+            "submit": "إرسال التقييم"
+          },
+          "verification": {
+            "title": "التحقق المبدئي",
+            "desc": "يرجى إكمال البيانات الأساسية للمتابعة في عملية الدفع وتأكيد الحجز.",
+            "fullName": "الاسم الكامل",
+            "fullNamePlaceholder": "أدخل اسمك الكامل",
+            "phone": "رقم الهاتف",
+            "phonePlaceholder": "05xxxxxxxx",
+            "cancel": "إلغاء",
+            "saving": "جاري الحفظ...",
+            "save": "حفظ ومتابعة"
+          }
+        }
+      },
+      "MaidDetails": {
+        "status": {
+          "loading": "جاري التحميل...",
+          "notFound": "العاملة غير موجودة",
+          "goBack": "العودة"
+        },
+        "badges": {
+          "fromAbroad": "من الخارج",
+          "fromLocal": "من الداخل"
+        },
+        "header": {
+          "fromOffice": "من {office}"
+        },
+        "stats": {
+          "experience": "{count} سنوات خبرة",
+          "expYears": "سنوات الخبرة",
+          "age": "السن",
+          "salary": "الراتب",
+          "currency": "درهم",
+          "expCountries": "بلاد الخبرة",
+          "noExp": "لا يوجد"
+        },
+        "tabs": {
+          "about": "التفاصيل",
+          "skills": "المهارات",
+          "pricing": "الأسعار",
+          "office": "المكتب"
+        },
+        "about": {
+          "nationality": "الجنسية",
+          "age": "العمر",
+          "years": "{count} سنة",
+          "religion": "الديانة",
+          "religions": {
+            "muslim": "مسلم",
+            "christian": "مسيحي",
+            "hindu": "هندوسي",
+            "buddhist": "بوذي"
+          },
+          "level": "المستوى",
+          "countries": "بلاد الخبرة",
+          "yearsExp": "سنوات الخبرة",
+          "documents": "المستندات",
+          "cv": "السيرة الذاتية (CV)",
+          "identity": "وثيقة الهوية"
+        },
+        "skills": {
+          "empty": "لا توجد مهارات مسجلة"
+        },
+        "pricing": {
+          "costsTitle": "تفاصيل التكاليف",
+          "salary": "الراتب الشهري",
+          "officeFee": "اجمالي رسوم استقدام العاملة",
+          "deposit": "الدفعة المقدمة",
+          "trial": "فترة التجربة",
+          "days": "يوم",
+          "trialFee": "رسوم: {fee} درهم",
+          "deliveryTitle": "التوصيل والاستلام",
+          "sameArea": "نفس المنطقة",
+          "diffArea": "خارج المنطقة",
+          "deliveryDuration": "مدة التوصيل",
+          "durationDays": "أيام",
+          "abroadTitle": "معلومات الاستقدام من الخارج",
+          "visaPrice": "سعر التأشيرة"
+        },
+        "office": {
+          "empty": "لا تتوفر معلومات المكتب",
+          "address": "العنوان",
+          "contact": "معلومات الاتصال",
+          "mobile": "موبايل: {number}",
+          "landline": "أرضي: {number}",
+          "license": "رقم الرخصة",
+          "terms": "الشروط والأحكام",
+          "viewContract": "مشاهدة العقد"
+        },
+        "contactCard": {
+          "title": "اتصل بالمكتب",
+          "bookNow": "احجز الآن",
+          "sendMessage": "أرسل رسالة",
+          "defaultOffice": "المكتب",
+          "defaultEmirate": "الإمارات",
+          "similarMaids": "عاملات مشابهات",
+          "yearsExp": "{count} سنوات خبرة"
+        },
+        "bookingModal": {
+          "title": "تأكيد الحجز",
+          "question": "هل تريد حجز:",
+          "infoTitle": "معلومات الحجز:",
+          "info1": "فترة الحجز: 3 ساعات",
+          "info2": "سيتم إرسال إشعار للمكتب بمعلوماتك",
+          "info3": "يمكنك إكمال الحجز أو إلغاؤه خلال فترة الحجز",
+          "cancel": "إلغاء",
+          "confirm": "تأكيد الحجز",
+          "processing": "جاري المعالجة...",
+          "error": "حدث خطأ أثناء الحجز. يرجى المحاولة مرة أخرى"
+        }
+      },
+      "Profile": {
+        "header": {
+          "title": "الملف الشخصي للكفيل",
+          "desc": "قم بتحديث معلوماتك الشخصية وعنوانك"
+        },
+        "messages": {
+          "fetchError": "فشل في تحميل البيانات",
+          "pictureLarge": "حجم الصورة كبير جداً",
+          "pictureMax": "الحجم الأقصى المسموح به 5 ميجابايت",
+          "deleteSuccess": "تم حذف الحساب بنجاح",
+          "deleteError": "فشل حذف الحساب",
+          "saveSuccess": "تم حفظ التغييرات بنجاح!",
+          "saveError": "فشل حفظ التغييرات",
+          "saveErrorDesc": "حدث خطأ أثناء الحفظ"
+        },
+        "picture": {
+          "title": "صورة الملف الشخصي",
+          "upload": "رفع صورة جديدة",
+          "maxSize": "الحجم الأقصى: 5 ميجابايت"
+        },
+        "personal": {
+          "title": "المعلومات الشخصية",
+          "fullName": "الاسم الكامل",
+          "fullNamePlaceholder": "أدخل اسمك الكامل",
+          "email": "البريد الإلكتروني",
+          "emailPlaceholder": "example@email.com",
+          "phone": "رقم الهاتف",
+          "phonePlaceholder": "+971 50 123 4567",
+          "emiratesId": "رقم الهوية الإماراتية",
+          "emiratesIdPlaceholder": "784-xxxx-xxxxxxx-x",
+          "nationality": "الجنسية",
+          "selectNationality": "اختر الجنسية",
+          "nationalities": {
+            "emirati": "إماراتي",
+            "saudi": "سعودي",
+            "kuwaiti": "كويتي",
+            "qatari": "قطري",
+            "bahraini": "بحريني",
+            "omani": "عماني",
+            "other": "أجنبي"
+          }
+        },
+        "location": {
+          "title": "العنوان والموقع",
+          "emirate": "الإمارة",
+          "selectEmirate": "اختر الإمارة",
+          "emirates": {
+            "abuDhabi": "أبوظبي",
+            "dubai": "دبي",
+            "sharjah": "الشارقة",
+            "ajman": "عجمان",
+            "uaq": "أم القيوين",
+            "rak": "رأس الخيمة",
+            "fujairah": "الفجيرة"
+          },
+          "address": "العنوان التفصيلي",
+          "addressPlaceholder": "رقم الفيلا/الشقة، اسم الشارع، المنطقة..."
+        },
+        "banking": {
+          "title": "المعلومات البنكية",
+          "iban": "رقم الآيبان (IBAN)",
+          "ibanPlaceholder": "AE...",
+          "ibanHint": "سيتم استخدام هذا الرقم لاسترجاع مبالغ الضمان في حال استحقاقها"
+        },
+        "settings": {
+          "title": "إعدادات الحساب",
+          "notifications": "تفعيل / تعطيل الإشعارات",
+          "notificationsDesc": "استلام إشعارات حول حالة الطلبات والتحديثات",
+          "changePassword": "تغيير كلمة المرور",
+          "changePasswordDesc": "تحديث كلمة المرور لحماية حسابك",
+          "changePassBtn": "تغيير كلمة المرور",
+          "deleteAccount": "حذف الحساب",
+          "deleteAccountDesc": "سيتم حذف جميع بياناتك نهائياً",
+          "deleteAlertTitle": "هل أنت متأكد من حذف الحساب؟",
+          "deleteAlertDesc": "هذا الإجراء لا يمكن التراجع عنه. سيتم حذف جميع بياناتك والطلبات الخاصة بك بشكل دائم من خوادمنا.",
+          "cancel": "إلغاء",
+          "confirmDelete": "تأكيد الحذف"
+        },
+        "actions": {
+          "cancel": "إلغاء",
+          "saving": "جاري الحفظ...",
+          "save": "حفظ التغييرات"
+        }
+      },
+      "Search": {
+        "header": {
+          "title": "ابحث عن عاملة منزل مثالية",
+          "desc": "ابحث واتصل بأفضل مكاتب التوظيف في الإمارات."
+        },
+        "filters": {
+          "title": "تحسين البحث",
+          "emirate": "الإمارة",
+          "selectEmirate": "اختر الإمارة",
+          "emirates": {
+            "dubai": "دبي",
+            "abu-dhabi": "أبوظبي",
+            "sharjah": "الشارقة",
+            "ajman": "عجمان",
+            "umm-al-quwain": "أم القيوين",
+            "ras-al-khaimah": "رأس الخيمة",
+            "fujairah": "الفجيرة"
+          },
+          "nationality": "الجنسية",
+          "nationalities": {
+            "philippines": "الفلبين",
+            "indonesia": "إندونيسيا",
+            "sri-lanka": "سريلانكا",
+            "ethiopia": "إثيوبيا"
+          },
+          "experienceLevel": "مستوى الخبرة",
+          "experienceLevels": {
+            "0-2": "0 - 2 سنة",
+            "3-5": "3 - 5 سنوات",
+            "5plus": "5+ سنوات"
+          },
+          "search": "بحث",
+          "reset": "إعادة تعيين المرشحات"
+        },
+        "results": {
+          "showing": "عرض",
+          "results": "النتائج",
+          "sortBy": "الترتيب حسب:",
+          "sortOptions": {
+            "relevance": "الأكثر صلة",
+            "experience": "الخبرة",
+            "recent": "الأحدث"
+          },
+          "noResults": "لا توجد نتائج مطابقة لبحثك",
+          "maidCard": {
+            "fromAbroad": "من الخارج",
+            "from": "من {office}",
+            "age": "{count} سنة",
+            "experienceYears": "{count} سنوات",
+            "available": "متاح",
+            "viewProfile": "عرض الملف الشخصي"
+          }
+        }
+      }
+    }
+  },
+  "Terms": {
+    "title": "الشروط والأحكام",
+    "content": "<p class=\"mb-6 font-semibold text-lg max-w-2xl bg-muted/30 p-4 rounded-lg border border-border\">\"منصة ساهل منصة رقمية للوساطة التقنية فقط ولا تمثل أي طرف في التوظيف أو التعاقد.\"</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">تعريف المنصة</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">منصة ساهل للوساطة التجارية (SAAHL Commercial Mediations) هي منصة رقمية تهدف إلى تنظيم عرض خدمات مكاتب الاستخدام المرخصة في دولة الإمارات العربية المتحدة وتسهيل الوصول إليها والتواصل معها بطريقة تقنية منظمة. تعمل المنصة كوسيط رقمي يتيح عرض المعلومات والخدمات دون أن تكون طرفًا في أي تعاقد أو اتفاق بين الأطراف.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">طبيعة الخدمة</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">تقوم المنصة بعرض خدمات مكاتب الاستخدام وتوفير وسيلة منظمة للمستخدمين للاطلاع على الخيارات المتاحة والتواصل مع المكاتب. ولا تتدخل المنصة في عمليات التوظيف أو التعاقد أو إدارة الاتفاقات بين المستخدمين ومكاتب الاستخدام.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">مسؤولية المستخدم</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">يلتزم المستخدم باستخدام المنصة بطريقة قانونية ومسؤولة، وتقديم معلومات صحيحة ودقيقة عند استخدام الخدمات أو التسجيل في المنصة، كما يتحمل المستخدم المسؤولية الكاملة عن أي استخدام يتم عبر حسابه.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">مسؤولية المكاتب</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">تتحمل مكاتب الاستخدام المسجلة في المنصة المسؤولية الكاملة عن صحة المعلومات المعروضة وعن الخدمات التي تقدمها للمستخدمين، بما في ذلك الالتزام بالقوانين والأنظمة المعمول بها في دولة الإمارات العربية المتحدة.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">حدود مسؤولية المنصة</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">تعمل منصة ساهل كوسيط تقني فقط، ولا تتحمل أي مسؤولية عن الاتفاقات أو العقود أو التفاهمات التي تتم بين المستخدمين ومكاتب الاستخدام، كما لا تتحمل المسؤولية عن جودة الخدمات المقدمة أو نتائج التعاملات بين الأطراف.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">الملكية الفكرية</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">جميع الحقوق المتعلقة بالمنصة بما في ذلك الاسم التجاري، والتصميم، والمحتوى، والبرمجيات، والعلامات التجارية، هي ملك لمنصة ساهل للوساطة التجارية، ولا يجوز استخدامها أو نسخها أو إعادة نشرها دون إذن مسبق.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">القانون المعمول به</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">تخضع هذه الشروط والأحكام وتفسر وفقًا لقوانين دولة الإمارات العربية المتحدة، وتكون الجهات القضائية المختصة في الدولة هي المرجع للنظر في أي نزاع قد ينشأ عنها.</p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">سياسة الخصوصية</h1>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">البيانات التي يتم جمعها</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">قد تقوم المنصة بجمع بعض المعلومات الأساسية من المستخدمين مثل الاسم، ورقم الهاتف، والبريد الإلكتروني، بالإضافة إلى بيانات الاستخدام المرتبطة باستخدام الموقع.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">كيفية استخدامها</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">تُستخدم المعلومات التي يتم جمعها لأغراض تشغيل المنصة وتحسين الخدمات المقدمة، وتسهيل التواصل مع المستخدمين، وتطوير تجربة الاستخدام.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">حماية البيانات</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">تلتزم المنصة باتخاذ الإجراءات التقنية والتنظيمية المناسبة لحماية بيانات المستخدمين ومنع الوصول غير المصرح به أو الاستخدام غير القانوني لتلك البيانات.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">مشاركة البيانات عند الضرورة القانونية</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">قد يتم الإفصاح عن بعض البيانات في حال وجود التزام قانوني بذلك أو بناءً على طلب الجهات المختصة وفق القوانين المعمول بها.</p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">سياسة المدفوعات والاسترجاع</h1>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">المدفوعات عبر مزود الدفع</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">قد تتم معالجة المدفوعات الخاصة بخدمات المنصة من خلال مزودي خدمات الدفع الإلكتروني المعتمدين، وتخضع هذه المعاملات لسياسات وشروط مزود خدمة الدفع.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">رسوم الخدمات الرقمية</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">أي رسوم يتم دفعها مقابل خدمات رقمية تقدمها المنصة تعتبر رسومًا مقابل استخدام تلك الخدمات، ويتم تحديدها وفقًا للخيارات أو الباقات المعروضة داخل المنصة.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">شروط الاسترجاع</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">تخضع عمليات الاسترجاع أو الإلغاء لشروط الخدمة المعروضة داخل المنصة، وقد تكون بعض الرسوم غير قابلة للاسترجاع بعد تنفيذ الخدمة الرقمية.</p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">سياسة الاستخدام المقبول</h1>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">الاستخدام القانوني</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">يجب استخدام المنصة بما يتوافق مع القوانين والأنظمة المعمول بها، وبما لا يتعارض مع الغرض الأساسي من خدمات المنصة.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">منع الاحتيال أو الانتحال</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">يُمنع على أي مستخدم تقديم معلومات مضللة أو انتحال شخصية أي جهة أو مكتب أو مستخدم آخر.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">منع الاختراق أو إساءة الاستخدام</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">يحظر محاولة الوصول غير المصرح به إلى أنظمة المنصة أو محاولة تعطيلها أو إساءة استخدام خدماتها بأي شكل.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">حق المنصة في تعليق الحساب</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">تحتفظ المنصة بالحق في تعليق أو إيقاف أي حساب يستخدم المنصة بشكل مخالف لهذه السياسات أو بطريقة قد تضر بالمنصة أو بالمستخدمين الآخرين.</p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">الأسئلة الشائعة والتواصل</h1>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">تعريف المنصة</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">منصة ساهل هي منصة رقمية تهدف إلى تنظيم عرض خدمات مكاتب الاستخدام المرخصة وتسهيل وصول المستخدمين إليها بطريقة واضحة ومنظمة.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">دورها كوسيط فقط</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">تعمل المنصة كوسيط تقني لعرض المعلومات والخدمات، ولا تمثل أي طرف في عمليات التوظيف أو التعاقد بين المستخدمين ومكاتب الاستخدام.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">طريقة استخدام الخدمة</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">يمكن للمستخدمين الاطلاع على خدمات المكاتب المتاحة داخل المنصة واختيار الخدمة المناسبة والتواصل مع المكتب المعني مباشرة وفق المعلومات المعروضة.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">وسائل التواصل</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">يمكن التواصل مع إدارة المنصة من خلال وسائل الاتصال المعلنة داخل الموقع لتقديم الاستفسارات أو طلب الدعم. البريد الإلكتروني <br/><a href=\"mailto:saahl2030@gmail.com\" class=\"text-primary hover:underline\" dir=\"ltr\">saahl2030@gmail.com</a></p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">تحديد المسؤولية والتعويض</h1>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">باستخدام منصة ساهل يقر المستخدم بأن المنصة تعمل كوسيط تقني لعرض الخدمات فقط، وأن جميع الاتفاقات أو الترتيبات تتم مباشرة بين المستخدم ومكاتب الاستخدام. ولا تتحمل المنصة أي مسؤولية قانونية أو مالية عن نتائج التعاملات بين الأطراف. كما يوافق المستخدم على تعويض المنصة عن أي مطالبات أو أضرار قد تنشأ نتيجة إساءة استخدام المنصة أو تقديم معلومات غير صحيحة أو نشوء نزاعات بين المستخدمين ومكاتب الاستخدام.</p>"
+  }
+}

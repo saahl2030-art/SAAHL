@@ -1,0 +1,1669 @@
+{
+  "common": {
+    "title": "Saahil",
+    "rights": "All rights reserved.",
+    "terms": "Terms and Conditions"
+  },
+  "Landing": {
+    "header": {
+      "nav": {
+        "kafala": "Transfer of sponsorship",
+        "howItWorks": "How it works",
+        "features": "Features",
+        "startNow": "Start now"
+      },
+      "auth": {
+        "login": "Login",
+        "startNow": "Start now"
+      }
+    },
+    "hero": {
+      "badge": "Sahil platform - we connect families with approved offices",
+      "title": "Search with confidence",
+      "subtitle": "For appropriate assistance through licensed offices",
+      "description": "Sahil provides an organized digital environment to display recruitment office services, and enables you to compare and communicate clearly through artificial intelligence search",
+      "cta": {
+        "search": "Start searching",
+        "agency": "Register your authorized office"
+      },
+      "trust": {
+        "licensed": "Direct communication between parties",
+        "secure": "Clear digital organization",
+        "guarantee": "Guaranteed trial period"
+      },
+      "stats": {
+        "offices": "Authorized office",
+        "families": "Happy family",
+        "emirates": "Emirates"
+      }
+    },
+    "whatIsSahel": {
+      "badge": "What is Sahil platform?",
+      "title": "A digital regulatory platform for accessing licensed recruitment offices",
+      "description": "Sahil is a regulatory digital platform that aims to facilitate access to licensed recruitment offices within the UAE, organize the offer of their services and link them to sponsors in a clear and transparent technical manner.",
+      "notDo": {
+        "title": "What the platform does not do:",
+        "list": [
+          "It does not recruit or recruit",
+          "Does not represent any party (sponsor or office)",
+          "Do not administer or receive any funds",
+          "Its role is limited to digital organization and facilitation only"
+        ]
+      }
+    },
+    "howItWorks": {
+      "badge": "Simple process",
+      "title": "How it works",
+      "description": "Three simple steps to find and hire a domestic worker",
+      "steps": {
+        "1": {
+          "title": "Search and match",
+          "description": "Browse certified female workers or use artificial intelligence to find the perfect match for your family's needs."
+        },
+        "2": {
+          "title": "Complete the application",
+          "description": "Reserve your selection with secure payment. "
+        },
+        "3": {
+          "title": "Complete the procedure",
+          "description": "Pick up or get delivery. "
+        }
+      }
+    },
+    "challenges": {
+      "badge": "Organization at a different level",
+      "title": "Organization reshapes the experience",
+      "description": "Sahil redefines the search and communication experience through an organized digital framework that raises the level of transparency and efficiency and gives both parties greater clarity at every step.",
+      "list": {
+        "info": {
+          "title": "Complete clarity",
+          "description": "Each step is presented in a clear order, away from randomness."
+        },
+        "compare": {
+          "title": "Practical and objective comparison",
+          "description": "An organized presentation that enables options to be clearly evaluated."
+        },
+        "clarity": {
+          "title": "Accurate information in one place",
+          "description": "Organizing data instead of dispersing it between multiple channels."
+        },
+        "channels": {
+          "title": "Professional organization of communication",
+          "description": "A clear framework governing the relationship between sponsors and offices."
+        },
+        "exhausting": {
+          "title": "Higher efficiency and less time",
+          "description": "Reduce complexity and improve the speed of decision making."
+        }
+      }
+    },
+    "solution": {
+      "badge": "Mechanism",
+      "title": "A clear digital organizing mechanism",
+      "description": "Sahil provides a unified digital environment that organizes the presentation and communication process between sponsors and licensed recruitment offices, which helps clarify options, organize requests, and improve the user experience for both parties.",
+      "stats": {
+        "licensed": "Licensed offices only",
+        "operational": "Operational intervention"
+      }
+    },
+    "features": {
+      "badge": "Why Sahil?",
+      "title": "Designed for families",
+      "description": "Everything you need to find the right worker and hire her with peace of mind",
+      "list": {
+        "ai": {
+          "title": "Smart matching with artificial intelligence",
+          "description": "Answer a few questions and the AI ​​finds the perfect worker for your family's unique needs."
+        },
+        "certified": {
+          "title": "Accredited offices",
+          "description": "All recruitment offices are licensed and accredited. "
+        },
+        "booking": {
+          "title": "3 hour reservation",
+          "description": "Reserve your selection immediately. "
+        },
+        "emirates": {
+          "title": "All seven emirates",
+          "description": "Find maids in Dubai, Abu Dhabi, Sharjah, and all over the Emirates."
+        },
+        "video": {
+          "title": "Video files",
+          "description": "Watch short video introductions to get to know the workers before making your decision."
+        },
+        "guarantee": {
+          "title": "Replacement guarantee",
+          "description": "Not satisfied during the trial period? "
+        }
+      }
+    },
+    "userType": {
+      "title": "Register your interest now",
+      "sponsor": {
+        "badge": "For sponsors",
+        "title": "Easy for sponsors",
+        "description": "Real value that makes your experience easier and clearer",
+        "benefits": {
+          "direct": {
+            "title": "Direct access",
+            "description": "For licensed offices only, without intermediaries"
+          },
+          "compare": {
+            "title": "Clear comparison",
+            "description": "Among the readily available options"
+          },
+          "organize": {
+            "title": "Organizing orders",
+            "description": "Easily and without complexity"
+          },
+          "saveTime": {
+            "title": "Save time",
+            "description": "Reducing time and effort consumed"
+          },
+          "trust": {
+            "title": "Reliable experience",
+            "description": "Digital, simple and organized"
+          }
+        },
+        "cta": "Register as a sponsor"
+      },
+      "office": {
+        "badge": "For recruitment offices",
+        "title": "Sahel Recruitment Offices",
+        "description": "An organized digital channel to display your services and reach a target group",
+        "benefits": {
+          "channel": {
+            "title": "Regulated digital channel",
+            "description": "To clearly display the services"
+          },
+          "targeted": {
+            "title": "Targeted reach",
+            "description": "For a real class of sponsors"
+          },
+          "fewerInquiries": {
+            "title": "Reduce inquiries",
+            "description": "Unqualified randomness"
+          },
+          "management": {
+            "title": "Clearer management",
+            "description": "For orders and follow up"
+          },
+          "professional": {
+            "title": "Professional appearance",
+            "description": "Enhances your digital presence and reliability"
+          }
+        },
+        "cta": "Register your office"
+      }
+    },
+    "policy": {
+      "badge": "Platform policy",
+      "title": "Transparency and commitment",
+      "description": "We adhere to the highest standards of transparency and compliance with applicable regulations",
+      "list": {
+        "regulatory": {
+          "title": "Regulatory platform only",
+          "description": "Sahil's role is limited to organizing the presentation and digital communication between the parties"
+        },
+        "noRecruitment": {
+          "title": "It does not engage in any recruitment activity",
+          "description": "The platform does not employ or recruit directly or indirectly"
+        },
+        "noFunds": {
+          "title": "Do not receive or administer any funds",
+          "description": "All financial transactions take place directly between the sponsor and the office outside the platform"
+        },
+        "neutral": {
+          "title": "It does not represent any office or sponsor",
+          "description": "The platform is neutral and does not represent the interests of any party"
+        },
+        "responsibility": {
+          "title": "Data is the responsibility of the entity providing it",
+          "description": "Each office is responsible for the accuracy and validity of the data it provides through the platform"
+        },
+        "compliance": {
+          "title": "Adherence to the directives of the competent authorities",
+          "description": "The platform adheres to all directives and regulations issued by the competent government authorities in the UAE"
+        }
+      }
+    },
+    "bottomNav": {
+      "dashboard": "Control panel",
+      "bookings": "Reservations",
+      "messages": "Messages",
+      "profile": "Profile"
+    }
+  },
+  "SponsorSearch": {
+    "title": "Find Your Perfect Domestic Worker",
+    "subtitle": "Search and connect with the best recruitment agencies in the UAE.",
+    "sidebar": {
+      "title": "Refine Search",
+      "emirate": "Emirate",
+      "selectEmirate": "Select Emirate",
+      "emirates": {
+        "dubai": "Dubai",
+        "abu-dhabi": "Abu Dhabi",
+        "sharjah": "Sharjah",
+        "ajman": "Ajman",
+        "umm-al-quwain": "Umm Al Quwain",
+        "ras-al-khaimah": "Ras Al Khaimah",
+        "fujairah": "Fujairah"
+      },
+      "nationality": "Nationality",
+      "experienceLevel": "Experience Level",
+      "searchButton": "Search",
+      "resetFilters": "Reset Filters"
+    },
+    "results": {
+      "showing": "Showing {count} results",
+      "sortBy": "Sort by:",
+      "sortOptions": {
+        "relevance": "Relevance",
+        "experience": "Experience",
+        "recent": "Recent"
+      },
+      "noResults": "No results found matching your search",
+      "fromAbroad": "From Abroad",
+      "fromOffice": "From {name}",
+      "yearsOld": "{count} years old",
+      "yearsExperience": "{count} years",
+      "available": "Available",
+      "viewProfile": "View Profile"
+    },
+    "nationalities": {
+      "philippines": "Philippines",
+      "indonesia": "Indonesia",
+      "sri-lanka": "Sri Lanka",
+      "ethiopia": "Ethiopia"
+    },
+    "experienceLevels": {
+      "0-2": "0 - 2 years",
+      "3-5": "3 - 5 years",
+      "5-plus": "5+ years"
+    }
+  },
+  "Auth": {
+    "ResetPassword": {
+      "title": "Reset Password",
+      "description": "Please enter your new password below to regain access to your account.",
+      "newPassword": "New Password",
+      "newPasswordPlaceholder": "Enter new password",
+      "confirmPassword": "Confirm Password",
+      "confirmPasswordPlaceholder": "Confirm new password",
+      "passwordRequirements": "Password Requirements:",
+      "reqLength": "Minimum 8 characters",
+      "reqComplexity": "Should include a mix of letters, numbers and symbols",
+      "updateButton": "Update Password",
+      "successTitle": "Password Updated Successfully",
+      "successMessage": "Your password has been successfully updated. You can now login with your new password.",
+      "goToLogin": "Back to Login",
+      "errors": {
+        "invalidLink": "Invalid or Expired Link",
+        "invalidLinkDesc": "The password reset link is invalid or has expired. Please request a new one.",
+        "updateFailed": "Update Failed",
+        "updateFailedDesc": "Could not update your password. Please try again later."
+      }
+    },
+    "ChooseAccount": {
+      "title": "Saahil",
+      "subtitle": "For Commercial Brokerage",
+      "kafeel": {
+        "title": "Sponsor",
+        "description": "Find domestic help"
+      },
+      "office": {
+        "title": "Recruitment Agency",
+        "description": "Domestic worker recruitment centers"
+      },
+      "kafala": {
+        "title": "Kafala Transfer",
+        "description": "Kafala transfer requests - Direct contact"
+      },
+      "alreadyHaveAccount": "Already have an account?",
+      "login": "Login"
+    },
+    "Login": {
+      "back": "Back",
+      "title": "Login",
+      "welcomeBack": "Welcome back to Saahil",
+      "verificationPrompt": "Enter the verification code sent to your email",
+      "code": "Verification Code",
+      "email": "Email Address",
+      "password": "Password",
+      "showPassword": "Show password",
+      "forgotPassword": "Forgot your password?",
+      "processing": "Processing...",
+      "loginButton": "Login",
+      "verifying": "Verifying...",
+      "confirm": "Confirm",
+      "noAccount": "Don't have an account?",
+      "createAccount": "Create a new account",
+      "toastVerificationSent": "Verification code sent",
+      "toastLoginSuccess": "Login successful!",
+      "toastVerificationSuccess": "Verification successful!",
+      "errors": {
+        "emailRequired": "Email is required",
+        "passwordRequired": "Password is required",
+        "invalidCode": "Code is required",
+        "invalidData": "Invalid Data",
+        "invalidDataDesc": "Please correct the highlighted errors",
+        "loginFailed": "Login Failed",
+        "verifyFailed": "Verification Failed"
+      }
+    },
+    "ForgotPassword": {
+      "title": "Recover Password",
+      "description": "We will help you recover your account",
+      "emailLabel": "Email Address",
+      "sendLink": "Send Recovery Link",
+      "rememberPassword": "Remember your password?",
+      "processing": "Processing...",
+      "toastSuccess": "Password reset link sent!",
+      "toastError": "Failed to send link"
+    },
+    "Signup": {
+      "errors": {
+        "invalidData": "Invalid Data",
+        "invalidDataDesc": "Please correct the highlighted errors",
+        "termsRequired": "You must agree to the Terms and Conditions",
+        "termsRequiredDesc": "Please read and agree to the terms before proceeding",
+        "registrationFailed": "Registration Failed",
+        "verificationFailed": "Verification Failed",
+        "fullNameRequired": "Full name is required",
+        "emiratesIdRequired": "Emirates ID is required",
+        "emiratesIdLength": "Emirates ID must be 15 digits",
+        "emirateRequired": "Emirate is required",
+        "areaRequired": "Area is required",
+        "phoneRequired": "Phone number is required",
+        "phoneInvalid": "Invalid phone number",
+        "nationalityRequired": "Nationality is required",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Invalid email format",
+        "passwordRequired": "Password is required",
+        "passwordLength": "Password must be at least 8 characters",
+        "passwordsMismatch": "Passwords do not match",
+        "officeNameRequired": "Office name is required",
+        "licenseRequired": "License number is required",
+        "licenseFileRequired": "You must upload the file",
+        "landlineRequired": "Landline number is required",
+        "mobileRequired": "Mobile number is required",
+        "mobileInvalid": "Invalid mobile number",
+        "unsupportedFileType": "Unsupported file type",
+        "usePdfOrJpg": "Please upload a PDF or JPG file"
+      },
+      "Kafeel": {
+        "title": "Create Sponsor Account",
+        "subtitle": "Start your journey with us today",
+        "stepOf": "Step {current} of {total}",
+        "next": "Next",
+        "prev": "Previous",
+        "register": "Create Account",
+        "confirmAndFinish": "Confirm & Finish",
+        "alreadyHaveAccount": "Already have an account?",
+        "steps": {
+          "1": "Basic Info",
+          "2": "Location & Area",
+          "3": "Contact Details",
+          "4": "Account Security",
+          "5": "Email Verification"
+        },
+        "fields": {
+          "fullName": "Full Name",
+          "emiratesId": "Emirates ID",
+          "emiratesIdHint": "Must be 15 digits",
+          "emirate": "Emirate",
+          "selectEmirate": "Select Emirate",
+          "area": "Area",
+          "phone": "Phone Number",
+          "nationality": "Nationality",
+          "selectNationality": "Select Nationality",
+          "bankAccount": "Bank Account Number (Optional)",
+          "email": "Email Address",
+          "password": "Password",
+          "confirmPassword": "Confirm Password",
+          "showPassword": "Show password",
+          "terms": "I agree to the Terms and Conditions and Terms of Use",
+          "verificationCode": "Enter the code sent to {email}",
+          "toastVerificationSent": "Verification code sent",
+          "toastSignupSuccess": "Registration successful!",
+          "toastVerificationSuccess": "Verification successful!"
+        }
+      },
+      "Office": {
+        "title": "Create Agency Account",
+        "subtitle": "Join thousands of successful agencies",
+        "stepOf": "Step {current} of {total}",
+        "next": "Next",
+        "prev": "Previous",
+        "register": "Create Account",
+        "confirmAndFinish": "Confirm & Finish",
+        "alreadyHaveAccount": "Already have an account?",
+        "steps": {
+          "1": "Office Info",
+          "2": "Contact Info",
+          "3": "Account Security",
+          "4": "Email Verification"
+        },
+        "fields": {
+          "officeName": "Office Name",
+          "licenseNumber": "License Number",
+          "uploadLicense": "Upload License (PDF or JPG)",
+          "clickToUpload": "Click to upload file",
+          "landline": "Landline Number",
+          "mobile": "Mobile Number",
+          "email": "Email Address",
+          "password": "Password",
+          "confirmPassword": "Confirm Password",
+          "showPassword": "Show password",
+          "terms": "I agree to the Terms and Conditions and Terms of Use",
+          "verificationCode": "Enter the code sent to {email}",
+          "toastVerificationSent": "Verification code sent",
+          "toastSignupSuccess": "Registration successful!",
+          "toastVerificationSuccess": "Verification successful!"
+        }
+      }
+    }
+  },
+  "Dashboard": {
+    "Sidebar": {
+      "dashboard": "Dashboard",
+      "bookings": "Bookings",
+      "profile": "Profile",
+      "messages": "Messages",
+      "officeLabel": "Recruitment Agency",
+      "sponsorLabel": "Sponsor",
+      "sahel": "Saahil",
+      "logoText": "S",
+      "sendFeedback": "Send Feedback",
+      "billing": "Billing & Subscription",
+      "notifications": "Notifications",
+      "logout": "Logout",
+      "billingOnlyOffices": "Billing management is only available for offices",
+      "billingError": "Failed to open billing management"
+    },
+    "KafalaTransfer": {
+      "title": "Transfer of Sponsorship (Kafala)",
+      "subtitle": "Connecting employers and domestic workers for transparent and reliable transfer processes.",
+      "navbar": {
+        "brand": "Saahil",
+        "home": "Home",
+        "account": "My Account",
+        "login": "Login",
+        "logout": "Logout",
+        "menu": "Menu",
+        "kafala": "Kafala Transfer"
+      },
+      "owner": {
+        "activeRequests": "My Active Requests",
+        "manageDescription": "Manage your sponsorship transfer requests using saved edit links",
+        "addNew": "Add New Request",
+        "myTransferRequests": "My Transfer Requests",
+        "expired": "Expired",
+        "unlisted": "Unlisted",
+        "actions": {
+          "unlist": "Unlist",
+          "relist": "Relist",
+          "completePayment": "Complete payment to publish request",
+          "edit": "Edit",
+          "delete": "Delete"
+        }
+      },
+      "addSection": {
+        "title": "Want to add a sponsorship transfer request?",
+        "description": "Add your request now and you'll get a special link to edit your request at any time",
+        "button": "Add New Request"
+      },
+      "visitor": {
+        "title": "Sponsorship Transfer Requests",
+        "description": "Organized display of sponsorship transfer requests with direct contact without mediation",
+        "filters": {
+          "searchPlaceholder": "Search by name or skills...",
+          "profession": "Profession",
+          "allProfessions": "All Professions",
+          "gender": "Gender",
+          "sortBy": "Sort By",
+          "reset": "Reset Filters",
+          "all": "All",
+          "male": "Male",
+          "female": "Female",
+          "sortOptions": {
+            "newest": "Newest",
+            "oldest": "Oldest",
+            "ageAsc": "Youngest",
+            "ageDesc": "Oldest",
+            "expirySoon": "Ending soon",
+            "mostTime": "Most time remaining"
+          }
+        },
+        "resultsCount": "Results count",
+        "emptyState": "No workers currently available in this list"
+      },
+      "workerCard": {
+        "years": "years",
+        "skills": "Skills:",
+        "contact": "Contact",
+        "details": "Details",
+        "remainingDays": "remaining days",
+        "endsToday": "Ends today"
+      },
+      "workerDetails": {
+        "title": "Worker Details",
+        "name": "Name",
+        "age": "Age",
+        "gender": "Gender",
+        "profession": "Field of Work",
+        "skills": "Skills",
+        "transferInfo": {
+          "title": "Transfer Information",
+          "reason": "Reason for sponsorship transfer request"
+        },
+        "displayInfo": {
+          "title": "Display Information",
+          "remainingTime": "Time remaining for display",
+          "remainingDays": "{days} days",
+          "footer": "Until the end of this worker's display period"
+        },
+        "displayDate": "Display Start Date",
+        "expiryDate": "Display End Date",
+        "contactNumber": "Contact Number",
+        "copyButton": "Copy Number",
+        "closeButton": "Close"
+      },
+      "addForm": {
+        "title": "Add Worker Info",
+        "editTitle": "Edit Worker Info",
+        "worker": "Worker",
+        "delete": "Delete",
+        "currency": "AED",
+        "totalRequired": "Total Amount Required:",
+        "saveChanges": "Save Changes",
+        "completeAndPay": "Complete and Go to Payment",
+        "cancel": "Cancel",
+        "deleteRequest": "Delete Request",
+        "fields": {
+          "name": "Full Name",
+          "namePlaceholder": "Enter full name",
+          "age": "Age",
+          "agePlaceholder": "Worker's age",
+          "gender": "Gender",
+          "genderPlaceholder": "Select Gender",
+          "profession": "Profession",
+          "professionPlaceholder": "e.g. Housemaid, Driver",
+          "nationality": "Nationality",
+          "nationalityPlaceholder": "Select Nationality",
+          "currentStatus": "Current Status",
+          "currentStatusPlaceholder": "Select Current Status",
+          "statusOptions": {
+            "onMySponsorship": "On my sponsorship",
+            "suspended": "Suspended from work",
+            "contractExpired": "Contract expired",
+            "readyForTransfer": "Ready for transfer"
+          },
+          "skills": "Skills",
+          "skillsPlaceholder": "Cooking, cleaning, etc. (comma separated)",
+          "profilePicture": "Profile Picture",
+          "clickToChange": "Click to change picture",
+          "clickOrDrag": "Click or drag to upload picture",
+          "reasons": "Reasons for Transfer",
+          "reasonsPlaceholder": "Why are you transferring sponsorship?",
+          "durationPackage": "Listing Duration Package",
+          "cannotEdit": "(Cannot be edited)",
+          "durationPlaceholder": "Select duration",
+          "startDate": "Display Start Date",
+          "contactNumber": "Contact Number (WhatsApp/Call)",
+          "contactPlaceholder": "05xxxxxxxx"
+        },
+        "packages": {
+          "1day": "1 Day Listing",
+          "3day": "3 Days Listing",
+          "7day": "7 Days Listing"
+        },
+        "errors": {
+          "fillRequired": "Please fill all required fields",
+          "validPhone": "Please enter a valid phone number (e.g. 05xxxxxxxx)"
+        }
+      },
+      "legalModal": {
+        "title": "Legal Declaration – Kafala Transfer",
+        "p1": "The user acknowledges the accuracy of the provided data and documents and bears full legal responsibility for them, and understands that the platform's role is limited to digital organization and display only, and does not guarantee the completion of the transfer of sponsorship or related regulatory approvals. The platform also bears no responsibility for delays or disputes between parties.",
+        "p2": "The paid fees are non-refundable, and the platform has the right to cancel or suspend the request in case of abuse or violation of regulations, and any potential liability – if any – is limited to the value of the paid fees only.",
+        "button": "I agree to the declaration"
+      },
+      "dialogs": {
+        "confirmDelete": {
+          "title": "Do you want to delete this worker?",
+          "description1": "Will permanently delete",
+          "description2": "from your system. This action cannot be undone."
+        },
+        "confirmUnlist": {
+          "title": "Do you want to unlist this worker?",
+          "description1": "Will hide",
+          "description2": "from the available workers list. You can relist later."
+        },
+        "confirmRelist": {
+          "title": "Do you want to relist this worker?",
+          "description1": "Will show",
+          "description2": "in the available workers list."
+        },
+        "success": {
+          "title": "Your request has been created successfully!",
+          "description": "Save this link to be able to edit your request at any time.",
+          "paymentReminder": "Payment must be completed to publish your request to the public.",
+          "copyButton": "Copy Edit Link",
+          "payButton": "Go to Payment (Publish Request)",
+          "autoSaved": "Link has been automatically saved in your browser",
+          "legalAgree": "I agree to the legal declaration and terms of sponsorship transfer"
+        }
+      },
+      "messages": {
+        "linkCopied": "Link copied!",
+        "fetchFailed": "Failed to load data",
+        "invalidLink": "Link is invalid or has expired",
+        "tokenNotFound": "Edit token not found. This post cannot be edited.",
+        "updateSuccess": "Request updated successfully",
+        "updateFailed": "Failed to update request",
+        "createSuccess": "Request created successfully",
+        "createFailed": "Failed to create request",
+        "deleteSuccess": "Request deleted successfully",
+        "unlistSuccess": "Request unlisted",
+        "relistSuccess": "Request relisted",
+        "actionFailed": "Action failed. You may need to login or use the correct edit link.",
+        "loading": "Loading...",
+        "paymentFailed": "Failed to start payment process. Please try again."
+      }
+    },
+    "Messages": {
+      "title": "Messages",
+      "searchPlaceholder": "Search in conversations",
+      "loading": "Loading messages...",
+      "noConversations": "No conversations yet",
+      "startHint": "Start a conversation by browsing offices or workers and sending a message to them.",
+      "backToDashboard": "Back to Dashboard",
+      "yesterday": "Yesterday",
+      "roles": {
+        "office": "Employment Office",
+        "sponsor": "Sponsor"
+      },
+      "writePlaceholder": "Write a message...",
+      "viewProfile": "View Profile",
+      "sharedFiles": "Shared Files",
+      "noSharedFiles": "No shared files",
+      "linkCopied": "Link copied successfully"
+    },
+    "Notifications": {
+      "title": "Notifications",
+      "subtitle": "Stay up to date with the latest alerts and messages.",
+      "loading": "Loading notifications...",
+      "markAllRead": "Mark all as read",
+      "noNotifications": "No notifications yet",
+      "viewDetails": "View Details",
+      "markRead": "Mark as read",
+      "messages": {
+        "fetchFailed": "Failed to fetch notifications",
+        "markReadFailed": "Failed to mark as read",
+        "markAllReadSuccess": "All notifications marked as read",
+        "markAllReadFailed": "Failed to mark all as read"
+      }
+    },
+    "Office": {
+      "dashboardTitle": "Dashboard",
+      "dashboardSubtitle": "Office Activity Overview",
+      "addNewMaid": "Add New Maid",
+      "maidsTitle": "Maids",
+      "stats": {
+        "activeMaids": "Active Maids",
+        "pendingBookings": "Pending Bookings",
+        "cancelledBookings": "Cancelled Bookings",
+        "completedContracts": "Completed Contracts",
+        "totalMaids": "Total Maids"
+      }
+    },
+    "components": {
+      "MaidsTable": {
+        "status": {
+          "AVAILABLE": "Available",
+          "BOOKED": "Booked",
+          "CONTRACTED": "Contracted",
+          "RETURNED": "Returned"
+        },
+        "columns": {
+          "id": "ID",
+          "name": "Name",
+          "nationality": "Nationality",
+          "status": "Status",
+          "age": "Age",
+          "actions": "Actions"
+        },
+        "loading": "Loading...",
+        "noMaids": "No maids currently",
+        "actions": {
+          "edit": "Edit",
+          "delete": "Delete",
+          "deleting": "Deleting..."
+        },
+        "messages": {
+          "deleteConfirm": "Are you sure you want to delete this maid?",
+          "deleteFailed": "Failed to delete maid"
+        }
+      },
+      "SubscriptionCard": {
+        "title": "Subscription Plan",
+        "badges": {
+          "trial": "Trial Period",
+          "active": "Active",
+          "expired": "Expired"
+        },
+        "descriptions": {
+          "trial": "Enjoy all features during the free trial period",
+          "monthly": "Monthly Subscription - 99 AED"
+        },
+        "daysRemainingTrial": "Days remaining in trial",
+        "daysRemaining": "Days remaining",
+        "daySingular": "Day",
+        "dayPlural": "Days",
+        "expiredTitle": "Your subscription has expired",
+        "expiredDesc": "Please renew your subscription to continue using the platform",
+        "trialUpsell": "Subscribe now for 99 AED/month to continue after trial ends",
+        "buttons": {
+          "subscribe": "Subscribe Now - 99 AED/month",
+          "loading": "Loading...",
+          "manageBilling": "Manage Billing"
+        },
+        "messages": {
+          "failedStart": "Failed to start subscription process",
+          "failedBilling": "Failed to open billing management"
+        }
+      },
+      "WelcomeDialog": {
+        "title": "Welcome",
+        "desc1": "Saahil platform supports recruitment agencies through a clear, organized, and easy-to-manage system",
+        "desc2": "We are happy you joined Saahil platform. You can now start adding maids and managing your office with ease.",
+        "startNow": "Start Now"
+      },
+      "NationalityChart": {
+        "title": "Nationalities Statistics",
+        "unknown": "Unknown",
+        "loading": "Loading..."
+      },
+      "BookingStatusChart": {
+        "title": "Bookings Status",
+        "noData": "No booking data",
+        "status": {
+          "RESERVED": "Reserved",
+          "CONFIRMED_TRIAL": "Under Trial",
+          "PROCESSED_FOR_VISA": "Under Process",
+          "COMPLETED": "Completed",
+          "CANCELLED": "Cancelled",
+          "RETURNED": "Returned",
+          "REPLACED": "Replaced",
+          "EXPIRED": "Expired"
+        }
+      },
+      "FeedbackModal": {
+        "title": "Send Your Feedback",
+        "description": "We'd love to hear what went well or how we can improve your experience.",
+        "placeholder": "Your feedback...",
+        "ratingRequired": "Please select a rating",
+        "messageRequired": "Please write your feedback",
+        "success": "Your feedback has been sent successfully",
+        "error": "An error occurred while sending feedback",
+        "cancel": "Cancel",
+        "send": "Send",
+        "sending": "Sending..."
+      },
+      "SubscriptionGuard": {
+        "expiredTitle": "Subscription Expired",
+        "expiredDesc": "Please renew your subscription to continue using all platform features",
+        "price": "99 AED",
+        "period": "per month",
+        "benefits": {
+          "unlimitedWorkers": "Add unlimited maids",
+          "bookingMessages": "Receive bookings and messages",
+          "dashboard": "Integrated dashboard",
+          "searchResults": "Appear in search results"
+        },
+        "subscribeBtn": "Subscribe Now",
+        "subscribing": "Loading...",
+        "failedStart": "Failed to start subscription"
+      },
+      "PaymentModal": {
+        "toastLoadError": "Failed to load payment summary",
+        "toastCreateError": "Failed to create payment process",
+        "toastTermsError": "Please agree to all terms and conditions"
+      },
+      "RefundModal": {
+        "toastReasonRequired": "Please enter return reason",
+        "toastBankInfoRequired": "Please enter all bank account details",
+        "toastCreateError": "Failed to create refund request"
+      },
+      "StripeOnboarding": {
+        "toastStartError": "Failed to start registration process"
+      }
+    },
+    "OfficeBookings": {
+      "title": "Bookings",
+      "subtitle": "Manage and track office bookings",
+      "exportData": "Export Data",
+      "filterTitle": "Filter Bookings",
+      "searchPlaceholder": "Search for maid or sponsor...",
+      "statusPlaceholder": "Select Status",
+      "allStatuses": "All Statuses",
+      "sortPlaceholder": "Sort by",
+      "sorting": {
+        "newest": "Newest First",
+        "oldest": "Oldest First",
+        "salaryHigh": "Highest Salary",
+        "salaryLow": "Lowest Salary"
+      },
+      "allBookingsTitle": "All Bookings",
+      "totalBookings": "Total Bookings",
+      "loading": "Loading bookings...",
+      "noBookings": "No matching bookings found",
+      "notAvailable": "Not Available",
+      "currency": "AED",
+      "columns": {
+        "maid": "Maid",
+        "sponsor": "Sponsor",
+        "bookingDate": "Booking Date",
+        "salary": "Salary",
+        "payment": "Payment",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "status": {
+        "RESERVED": "Reserved",
+        "CONFIRMED_TRIAL": "Confirmed Trial",
+        "PROCESSED_FOR_VISA": "Under Processing",
+        "COMPLETED": "Completed",
+        "CANCELLED": "Cancelled",
+        "RETURNED": "Returned",
+        "REPLACED": "Replaced",
+        "EXPIRED": "Expired"
+      },
+      "messages": {
+        "deleteConfirm": "Are you sure you want to delete this booking from your list? This action cannot be undone.",
+        "deleteSuccess": "Booking deleted from your list successfully",
+        "deleteFailed": "Failed to delete booking"
+      }
+    },
+    "NewMaid": {
+      "titles": {
+        "new": "Add New Maid Profile",
+        "edit": "Edit Maid Profile",
+        "newSubtitle": "Enter maid details and upload photos and intro video",
+        "editSubtitle": "Update maid details and add new photos if you wish",
+        "maidType": "Maid Type",
+        "selectMaidType": "Select the type of maid you want to add",
+        "personalDetails": "Personal Details",
+        "professionalInfo": "Professional Information",
+        "pricingInfo": "Pricing Information",
+        "deliveryInfo": "Delivery Information",
+        "abroadMaidInfo": "Abroad Maid Information",
+        "mediaUploads": "Media Uploads"
+      },
+      "types": {
+        "local": "Maid from inside the country",
+        "localDesc": "Maid currently inside the country and ready to work",
+        "abroad": "Maid from outside the country",
+        "abroadDesc": "Maid brought from abroad (requires visa)"
+      },
+      "fields": {
+        "fullName": "Full Name",
+        "fullNamePlaceholder": "Enter maid's full name",
+        "nationality": "Nationality",
+        "nationalityPlaceholder": "Enter nationality",
+        "religion": "Religion",
+        "religionPlaceholder": "Select Religion",
+        "religions": {
+          "muslim": "Muslim",
+          "christian": "Christian",
+          "hindu": "Hindu",
+          "buddhist": "Buddhist",
+          "other": "Other"
+        },
+        "age": "Age",
+        "agePlaceholder": "e.g., 28",
+        "referenceNumber": "Maid ID Reference",
+        "referenceNumberPlaceholder": "Enter maid's internal reference ID (optional)",
+        "referenceNumberDesc": "This number is for the office to identify the maid internally.",
+        "experienceLevel": "Experience Level",
+        "experienceLevelPlaceholder": "Select Experience Level",
+        "levels": {
+          "beginner": "Beginner",
+          "intermediate": "Intermediate",
+          "advanced": "Advanced",
+          "expert": "Expert"
+        },
+        "supervisorName": "Supervisor Name",
+        "supervisorNamePlaceholder": "Enter supervisor name",
+        "supervisorPhone": "Supervisor Phone",
+        "supervisorPhonePlaceholder": "e.g., +971501234567",
+        "skills": "Skills",
+        "availableSkills": {
+          "cooking": "Cooking",
+          "cleaning": "Cleaning",
+          "babysitting": "Babysitting",
+          "elderlyCare": "Elderly Care",
+          "ironing": "Ironing",
+          "sewing": "Sewing",
+          "driving": "Driving",
+          "gardening": "Gardening"
+        },
+        "previousExperience": "Previous Experience",
+        "addExperience": "Add Experience",
+        "country": "Country",
+        "countryPlaceholder": "Select Country",
+        "countries": {
+          "uae": "UAE",
+          "saudi": "Saudi Arabia",
+          "kuwait": "Kuwait",
+          "qatar": "Qatar",
+          "bahrain": "Bahrain",
+          "oman": "Oman",
+          "jordan": "Jordan",
+          "lebanon": "Lebanon",
+          "egypt": "Egypt",
+          "other": "Other Countries"
+        },
+        "yearsCount": "Years",
+        "yearsPlaceholder": "e.g., 3",
+        "deleteExperience": "Delete Experience",
+        "noExperienceAdded": "No experiences added yet",
+        "addFirstExperience": "Add first experience"
+      },
+      "pricing": {
+        "monthlySalary": "Monthly Salary (AED)",
+        "salaryPlaceholder": "e.g., 1500",
+        "totalOfficeFee": "Total Recruitment Fee (AED)",
+        "feePlaceholder": "e.g., 5000",
+        "trialDays": "Trial Period (Days)",
+        "trialDaysPlaceholder": "e.g., 30",
+        "trialFee": "Trial Period Fee (AED)",
+        "trialFeePlaceholder": "e.g., 500",
+        "collectAdvance": "Do you want to collect an advance payment (guarantee amount)?",
+        "collectAdvanceYesDesc": "The advance payment amount will be specified for the client to pay upon booking.",
+        "collectAdvanceNoDesc": "No advance payment will be requested upon booking (default value is 0).",
+        "guaranteeAmount": "Advance Payment (AED)",
+        "guaranteePlaceholder": "e.g., 1000",
+        "guaranteeDesc": "The amount to be collected now from the client (guarantee amount)",
+        "vatRate": "VAT %",
+        "vatPlaceholder": "e.g., 5",
+        "vatDesc": "VAT percentage (required when collecting the full amount)",
+        "officeFeeLabel": "Recruitment Fee:",
+        "currency": "AED",
+        "vatValueLabel": "VAT Amount",
+        "totalAmountLabel": "Total Amount:",
+        "advanceRequiredLabel": "Advance Payment (Required Now):",
+        "remainingAmountLabel": "Remaining Amount:"
+      },
+      "delivery": {
+        "deliveryFeeSame": "Delivery Fee - Same Area (AED)",
+        "deliveryFeeSamePlaceholder": "e.g., 100",
+        "deliveryFeeDifferent": "Delivery Fee - Outside Area (AED)",
+        "deliveryFeeDifferentPlaceholder": "e.g., 200",
+        "deliveryDuration": "Expected Delivery Duration (Days)",
+        "deliveryDurationPlaceholder": "e.g., 3"
+      },
+      "abroad": {
+        "abroadMaidInfoDesc": "These fields are required for maids coming from abroad",
+        "visaPrice": "Visa Price (AED)",
+        "visaPricePlaceholder": "e.g., 3000",
+        "visaPriceDesc": "Cost of issuing work visa for the maid"
+      },
+      "media": {
+        "mediaUploadsAlert": "For the best viewing experience, we recommend using images with 800x600 pixels and high-quality video.",
+        "photosLabel": "Photos",
+        "of": "of",
+        "uploaded": "uploaded",
+        "clickOrDrag": "Click to upload or drag and drop",
+        "photoFormat": "SVG, PNG, JPG or GIF (max 800x400 px)",
+        "videoLabel": "Introductory Video (10 seconds)",
+        "videoFormat": "MP4, MOV (max 10 seconds)",
+        "identityDoc": "Identity Document",
+        "clickToUploadIdentity": "Click to upload identity document",
+        "docFormat": "PDF, JPG, PNG (max 5MB)",
+        "viewCurrentIdentity": "View current identity document",
+        "cvDoc": "Resume (CV)",
+        "clickToUploadCv": "Click to upload resume",
+        "viewCurrentCv": "View current resume"
+      },
+      "actions": {
+        "cancel": "Cancel",
+        "saving": "Saving...",
+        "save": "Save Profile"
+      },
+      "messages": {
+        "maxPhotosLimit": "You can only upload {remainingSlots} photos",
+        "photoTooLarge": "Image size {name} is too large",
+        "videoTooLarge": "Video size is too large",
+        "docTooLarge": "Document size is too large",
+        "cvTooLarge": "Resume size is too large",
+        "loadFailed": "Failed to load maid data",
+        "saveFailed": "An error occurred while saving data",
+        "guaranteeExceedsFee": "Advance payment cannot exceed recruitment fee ({max} AED)",
+        "loading": "Loading..."
+      }
+    },
+    "OfficeProfile": {
+      "title": "Office Profile",
+      "subtitle": "Update your office information to display to clients",
+      "verification": {
+        "success": "Verification request sent successfully",
+        "failed": "Failed to send verification request",
+        "unknownError": "Something went wrong",
+        "hours": "hours",
+        "accountNotVerified": "Your account is not verified",
+        "notVerifiedDesc": "Your maids will not be shown to sponsors until your account is verified. Please ensure all data is completed and upload your trade license for review and activation by management.",
+        "accountVerified": "Your account is verified and active",
+        "verifiedDesc": "You can now add maids and they will appear in search results for sponsors.",
+        "requestVerificationBtn": "Request Account Verification",
+        "requestVerificationConfirmTitle": "Request Account Verification",
+        "requestVerificationConfirmDesc": "Are you sure you have completed all profile information and uploaded the office license? Your request will be sent to management for review.",
+        "cancel": "Cancel",
+        "sending": "Sending...",
+        "requestSent": "Requested ({time} left)"
+      },
+      "form": {
+        "logoSection": {
+          "title": "Office Logo",
+          "uploadNewLogo": "Upload New Logo",
+          "maxSizeLabel": "Maximum size: 5MB",
+          "maxSizeDesc": "Maximum allowed size is 5MB",
+          "imageTooLarge": "Image size is too large"
+        },
+        "basicInfo": {
+          "title": "Basic Information",
+          "officeName": "Office Name",
+          "officeNamePlaceholder": "Office Name",
+          "licenseNumber": "License Number",
+          "licenseNumberPlaceholder": "License Number",
+          "licenseDocument": "License Document",
+          "licenseFile": "License File",
+          "viewFile": "View File",
+          "allowedFormats": "Allowed file formats: PDF, JPG, PNG",
+          "landlineNumber": "Landline Number",
+          "landlineNumberPlaceholder": "Landline Number",
+          "mobileNumber": "Mobile Number",
+          "mobileNumberPlaceholder": "Mobile Number"
+        },
+        "aboutOffice": {
+          "title": "About Office",
+          "officeFeatures": "1. Office Features",
+          "officeFeaturesPlaceholder": "Write office features here...",
+          "whyUs": "2. Why Us?",
+          "whyUsPlaceholder": "Why should they choose us?",
+          "whatDistinguishesUs": "3. What distinguishes us?",
+          "whatDistinguishesUsPlaceholder": "What makes us different?",
+          "customerCommitment": "4. Our commitment to customers",
+          "customerCommitmentPlaceholder": "Our commitment to our customers...",
+          "performanceStandards": "5. Our performance standards",
+          "performanceStandardsPlaceholder": "Quality and performance standards..."
+        },
+        "location": {
+          "title": "Geographical Location",
+          "emirate": "Emirate",
+          "selectEmirate": "Select Emirate",
+          "emirates": {
+            "abudhabi": "Abu Dhabi",
+            "dubai": "Dubai",
+            "sharjah": "Sharjah",
+            "ajman": "Ajman",
+            "ummalquwain": "Umm Al Quwain",
+            "rasalkhaimah": "Ras Al Khaimah",
+            "fujairah": "Fujairah"
+          },
+          "area": "Area",
+          "areaPlaceholder": "e.g., Al Muroor, Al Khalidiya...",
+          "street": "Street",
+          "streetPlaceholder": "Street Name",
+          "googleMapLink": "Google Map Link",
+          "googleMapLinkPlaceholder": "https://maps.google.com/..."
+        },
+        "policies": {
+          "title": "Terms and Policies",
+          "contractTerms": "Domestic Worker Contract Terms",
+          "termsFile": "Terms File",
+          "replacementPolicy": "Replacement and Return Policy",
+          "policyFile": "Policy File",
+          "allowedFormats": "Allowed file formats: PDF, DOC, DOCX"
+        },
+        "banking": {
+          "title": "Banking Information",
+          "bankName": "Bank Name",
+          "bankNamePlaceholder": "e.g., First Abu Dhabi Bank",
+          "bankAccountNumber": "Bank Account Number / IBAN",
+          "bankAccountNumberPlaceholder": "AE123456789012345678901",
+          "bankAccountDesc": "This account will be used to transfer funds from sponsors"
+        },
+        "whatsapp": {
+          "title": "WhatsApp Communication",
+          "whatsappNumber": "WhatsApp Number",
+          "whatsappNumberPlaceholder": "+971501234567",
+          "whatsappNumberDesc": "Enter number with country code (e.g., +971501234567)",
+          "autoGeneratedLink": "Auto-generated link:",
+          "whatsappDesc": "A WhatsApp button will appear for instant communication with clients. Link is auto-generated from the number."
+        },
+        "actions": {
+          "saveChanges": "Save Changes",
+          "saving": "Saving..."
+        }
+      },
+      "messages": {
+        "saveSuccess": "Changes saved successfully!",
+        "saveFailed": "Failed to save changes",
+        "saveErrorDesc": "An error occurred while saving",
+        "fetchError": "Failed to load data"
+      }
+    },
+    "OfficeDetails": {
+      "messages": {
+        "fetchError": "Failed to load office data",
+        "notFound": "Office not found"
+      },
+      "header": {
+        "verified": "Verified",
+        "reviews": "reviews",
+        "since": "Since {year}",
+        "viewOnMap": "(View on map)",
+        "callOffice": "Call Office",
+        "sendMessage": "Send Message"
+      },
+      "about": {
+        "title": "About Office",
+        "noDescription": "No description available.",
+        "stats": {
+          "availableMaids": "Available Maids",
+          "activeContracts": "Active Contracts",
+          "successRate": "Success Rate"
+        }
+      },
+      "latestMaids": {
+        "title": "Latest Maids",
+        "available": "Available",
+        "years": "years",
+        "noMaids": "No maids available right now"
+      },
+      "reviews": {
+        "title": "Reviews",
+        "noReviews": "No reviews yet"
+      },
+      "contact": {
+        "title": "Contact Information",
+        "notAvailable": "Not available"
+      },
+      "licenses": {
+        "title": "Licenses & Memberships"
+      }
+    },
+    "Sponsor": {
+      "Home": {
+        "welcome": "Welcome, {name}!",
+        "guest": "Guest",
+        "subtitle": "Choose the perfect way to find the right domestic help for your family",
+        "aiSearch": {
+          "title": "Smart Search",
+          "description": "Smart and accurate recommendations",
+          "button": "Start Smart Search"
+        },
+        "regularSearch": {
+          "title": "Regular Search",
+          "description": "Full control over search criteria",
+          "button": "Browse Maids"
+        }
+      },
+      "AISearch": {
+        "steps": {
+          "family": {
+            "title": "Family Details",
+            "description": "This helps us provide suitable options for your family"
+          },
+          "home": {
+            "title": "Housing",
+            "description": "We use housing type to show options that fit your needs"
+          },
+          "service": {
+            "title": "Service",
+            "description": "Select the type of service that fits your needs"
+          }
+        },
+        "form": {
+          "familySize": {
+            "label": "How many members in your family?",
+            "options": {
+              "small": "1-2 members",
+              "medium": "3-4 members",
+              "large": "5+ members"
+            }
+          },
+          "hasChildren": {
+            "label": "Do you have children?",
+            "yes": "Yes",
+            "no": "No"
+          },
+          "childrenAges": {
+            "label": "Children Ages",
+            "options": {
+              "age0_3": "0-3 years",
+              "age4_6": "4-6 years",
+              "age7_12": "7-12 years",
+              "age13_plus": "13+ years"
+            }
+          },
+          "homeType": {
+            "label": "Home Type",
+            "options": {
+              "villa": "Villa",
+              "apartment": "Apartment",
+              "penthouse": "Penthouse",
+              "townhouse": "Townhouse"
+            }
+          },
+          "specialNeeds": {
+            "label": "Special Needs (Optional)",
+            "options": {
+              "cooking": "Cooking",
+              "childcare": "Childcare",
+              "elderly": "Elderly Care",
+              "laundry": "Laundry & Ironing",
+              "cleaning": "Deep Cleaning"
+            }
+          },
+          "additionalDetails": {
+            "label": "Additional Preferences",
+            "placeholder": "Write any other details that matter to you, such as preferred nationality, religion, or language..."
+          }
+        },
+        "buttons": {
+          "back": "Back",
+          "next": "Next",
+          "showResults": "Show Results"
+        }
+      },
+      "Results": {
+        "loading": {
+          "msg1": "Analyzing your preferences...",
+          "msg2": "Searching for the best matching maids...",
+          "msg3": "Matching skills and experiences...",
+          "msg4": "Preparing final results...",
+          "subtext": "AI is working to find your perfect match"
+        },
+        "errors": {
+          "noData": "Search data not found",
+          "apiError": "Error connecting to AI service"
+        },
+        "retry": "Go back and try again",
+        "header": {
+          "title": "AI Recommended Results",
+          "subtitle": "We found {count} suitable maids for your needs",
+          "filteredBy": "(Filtered by: {nationalities}, Age {minAge}-{maxAge}, Salary {maxSalary})",
+          "anyNationality": "Any nationality",
+          "notSpecified": "Not specified",
+          "open": "Open"
+        },
+        "noResults": {
+          "title": "No results found matching your criteria exactly.",
+          "button": "Edit Search Options"
+        },
+        "maidCard": {
+          "abroad": "From Abroad",
+          "matchScore": "Match: {score}%",
+          "fromOffice": "From {office}",
+          "years": "years",
+          "experience": "{count} years experience",
+          "viewProfile": "View Full Profile",
+          "bookNow": "Book Now"
+        }
+      },
+      "Bookings": {
+        "title": "My Bookings",
+        "subtitle": "Manage and track all your bookings",
+        "search": {
+          "placeholder": "Search by name..."
+        },
+        "tabs": {
+          "all": "All",
+          "reserved": "Reserved",
+          "active": "Active"
+        },
+        "empty": {
+          "loading": "Loading...",
+          "title": "No bookings found",
+          "button": "Start Searching"
+        },
+        "toast": {
+          "paymentSuccess": "Payment successful! Booking status will be updated.",
+          "paymentCancelled": "Payment cancelled",
+          "paymentComplete": "Payment completed successfully! Maid approved.",
+          "cancelConfirm": "Are you sure you want to cancel the booking?",
+          "cancelSuccess": "Booking cancelled successfully",
+          "cancelFailed": "Failed to cancel booking",
+          "deleteConfirm": "Are you sure you want to delete this booking from your list? This action cannot be undone.",
+          "deleteSuccess": "Booking deleted successfully",
+          "deleteFailed": "Failed to delete booking",
+          "extendSuccess": "Booking extended successfully",
+          "extendFailed": "Failed to extend booking (it may have already been extended)",
+          "fillRequired": "Please fill all required fields",
+          "profileSuccess": "Profile updated successfully",
+          "profileFailed": "Failed to update profile",
+          "ratingRequired": "Please select a rating",
+          "reviewSuccess": "Thank you! Your review has been submitted successfully",
+          "reviewFailed": "An error occurred while submitting your review",
+          "approveSuccess": "Maid approved successfully! Payment already completed.",
+          "approveFailed": "Failed to approve maid"
+        },
+        "time": {
+          "expired": "Expired",
+          "timeLeft": "{hours} hours and {minutes} minutes"
+        },
+        "card": {
+          "maidInfo": "Maid Information",
+          "nationality": "Nationality:",
+          "age": "Age:",
+          "years": "years",
+          "experience": "Experience:",
+          "expYears": "years",
+          "officeInfo": "Office Information",
+          "office": "Office:",
+          "fromAbroad": "From Abroad",
+          "arrivalAfter": "Arrival after",
+          "deliveryWithin": "Delivery within",
+          "days": "days",
+          "status": {
+            "trial": "Trial Period",
+            "completed": "Completed",
+            "reserved": "Reserved",
+            "returned": "Returned",
+            "replaced": "Replaced",
+            "cancelled": "Cancelled"
+          },
+          "paid": "Paid",
+          "currency": "AED",
+          "depositPaid": "Deposit Paid",
+          "rateOffice": "Rate Office",
+          "reviewed": "Reviewed",
+          "expiresIn": "Booking expires in: ",
+          "actions": {
+            "contact": "Contact Office",
+            "payDeposit": "Pay Deposit",
+            "cancel": "Cancel",
+            "extend": "Extend Booking",
+            "approveCompleted": "Approve Maid (Payment Completed)",
+            "approvePay": "Complete Payment and Approve Maid",
+            "returnReplace": "Return / Replace",
+            "delete": "Remove from list"
+          }
+        },
+        "modals": {
+          "review": {
+            "title": "Rate Office",
+            "desc": "How was your experience with office {office}?",
+            "clickToRate": "Click to rate",
+            "ratings": {
+              "excellent": "Excellent",
+              "veryGood": "Very Good",
+              "good": "Good",
+              "acceptable": "Acceptable",
+              "bad": "Bad"
+            },
+            "commentLabel": "Your comment (optional)",
+            "commentPlaceholder": "Share details of your experience...",
+            "cancel": "Cancel",
+            "submitting": "Submitting...",
+            "submit": "Submit Review"
+          },
+          "verification": {
+            "title": "Initial Verification",
+            "desc": "Please complete basic information to proceed with payment and confirm booking.",
+            "fullName": "Full Name",
+            "fullNamePlaceholder": "Enter your full name",
+            "phone": "Phone Number",
+            "phonePlaceholder": "05xxxxxxxx",
+            "cancel": "Cancel",
+            "saving": "Saving...",
+            "save": "Save and Continue"
+          }
+        }
+      },
+      "MaidDetails": {
+        "status": {
+          "loading": "Loading...",
+          "notFound": "Maid not found",
+          "goBack": "Go Back"
+        },
+        "badges": {
+          "fromAbroad": "From Abroad",
+          "fromLocal": "From Local"
+        },
+        "header": {
+          "fromOffice": "From {office}"
+        },
+        "stats": {
+          "experience": "{count} years experience",
+          "expYears": "Years Experience",
+          "age": "Age",
+          "salary": "Salary",
+          "currency": "AED",
+          "expCountries": "Countries of Experience",
+          "noExp": "None"
+        },
+        "tabs": {
+          "about": "Details",
+          "skills": "Skills",
+          "pricing": "Pricing",
+          "office": "Office"
+        },
+        "about": {
+          "nationality": "Nationality",
+          "age": "Age",
+          "years": "{count} years",
+          "religion": "Religion",
+          "religions": {
+            "muslim": "Muslim",
+            "christian": "Christian",
+            "hindu": "Hindu",
+            "buddhist": "Buddhist"
+          },
+          "level": "Experience Level",
+          "countries": "Countries of Experience",
+          "yearsExp": "Years of Experience",
+          "documents": "Documents",
+          "cv": "CV",
+          "identity": "Identity Document"
+        },
+        "skills": {
+          "empty": "No skills recorded"
+        },
+        "pricing": {
+          "costsTitle": "Cost Details",
+          "salary": "Monthly Salary",
+          "officeFee": "Total Recruitment Fee",
+          "deposit": "Advance Payment",
+          "trial": "Trial Period",
+          "days": "days",
+          "trialFee": "Fee: {fee} AED",
+          "deliveryTitle": "Delivery and Receipt",
+          "sameArea": "Same Area",
+          "diffArea": "Outside Area",
+          "deliveryDuration": "Delivery Duration",
+          "durationDays": "days",
+          "abroadTitle": "Information for Recruitment from Abroad",
+          "visaPrice": "Visa Price"
+        },
+        "office": {
+          "empty": "No office information available",
+          "address": "Address",
+          "contact": "Contact Information",
+          "mobile": "Mobile: {number}",
+          "landline": "Landline: {number}",
+          "license": "License Number",
+          "terms": "Terms and Conditions",
+          "viewContract": "View Contract"
+        },
+        "contactCard": {
+          "title": "Contact Office",
+          "bookNow": "Book Now",
+          "sendMessage": "Send Message",
+          "defaultOffice": "Office",
+          "defaultEmirate": "UAE",
+          "similarMaids": "Similar Maids",
+          "yearsExp": "{count} years experience"
+        },
+        "bookingModal": {
+          "title": "Confirm Booking",
+          "question": "Do you want to book:",
+          "infoTitle": "Booking Information:",
+          "info1": "Booking period: 3 hours",
+          "info2": "A notification will be sent to the office with your details",
+          "info3": "You can complete or cancel the booking during the reservation period",
+          "cancel": "Cancel",
+          "confirm": "Confirm Booking",
+          "processing": "Processing...",
+          "error": "An error occurred while booking. Please try again"
+        }
+      },
+      "Profile": {
+        "header": {
+          "title": "Sponsor Profile",
+          "desc": "Update your personal information and address"
+        },
+        "messages": {
+          "fetchError": "Failed to load data",
+          "pictureLarge": "Image size is too large",
+          "pictureMax": "Maximum allowed size is 5MB",
+          "deleteSuccess": "Account successfully deleted",
+          "deleteError": "Failed to delete account",
+          "saveSuccess": "Changes saved successfully!",
+          "saveError": "Failed to save changes",
+          "saveErrorDesc": "An error occurred while saving"
+        },
+        "picture": {
+          "title": "Profile Picture",
+          "upload": "Upload New Picture",
+          "maxSize": "Maximum size: 5MB"
+        },
+        "personal": {
+          "title": "Personal Information",
+          "fullName": "Full Name",
+          "fullNamePlaceholder": "Enter your full name",
+          "email": "Email",
+          "emailPlaceholder": "example@email.com",
+          "phone": "Phone Number",
+          "phonePlaceholder": "+971 50 123 4567",
+          "emiratesId": "Emirates ID",
+          "emiratesIdPlaceholder": "784-xxxx-xxxxxxx-x",
+          "nationality": "Nationality",
+          "selectNationality": "Select Nationality",
+          "nationalities": {
+            "emirati": "Emirati",
+            "saudi": "Saudi",
+            "kuwaiti": "Kuwaiti",
+            "qatari": "Qatari",
+            "bahraini": "Bahraini",
+            "omani": "Omani",
+            "other": "Other"
+          }
+        },
+        "location": {
+          "title": "Address & Location",
+          "emirate": "Emirate",
+          "selectEmirate": "Select Emirate",
+          "emirates": {
+            "abuDhabi": "Abu Dhabi",
+            "dubai": "Dubai",
+            "sharjah": "Sharjah",
+            "ajman": "Ajman",
+            "uaq": "Umm Al Quwain",
+            "rak": "Ras Al Khaimah",
+            "fujairah": "Fujairah"
+          },
+          "address": "Detailed Address",
+          "addressPlaceholder": "Villa/Apartment number, street name, area..."
+        },
+        "banking": {
+          "title": "Banking Information",
+          "iban": "IBAN",
+          "ibanPlaceholder": "AE...",
+          "ibanHint": "This number will be used for refunding guarantee amounts if applicable"
+        },
+        "settings": {
+          "title": "Account Settings",
+          "notifications": "Enable / Disable Notifications",
+          "notificationsDesc": "Receive notifications regarding order status and updates",
+          "changePassword": "Change Password",
+          "changePasswordDesc": "Update your password to protect your account",
+          "changePassBtn": "Change Password",
+          "deleteAccount": "Delete Account",
+          "deleteAccountDesc": "All your data will be permanently deleted",
+          "deleteAlertTitle": "Are you sure you want to delete the account?",
+          "deleteAlertDesc": "This action cannot be undone. All your data and orders will be permanently deleted from our servers.",
+          "cancel": "Cancel",
+          "confirmDelete": "Confirm Deletion"
+        },
+        "actions": {
+          "cancel": "Cancel",
+          "saving": "Saving...",
+          "save": "Save Changes"
+        }
+      },
+      "Search": {
+        "header": {
+          "title": "Find the Perfect Maid",
+          "desc": "Search and connect with the best recruitment offices in the UAE."
+        },
+        "filters": {
+          "title": "Refine Search",
+          "emirate": "Emirate",
+          "selectEmirate": "Select Emirate",
+          "emirates": {
+            "dubai": "Dubai",
+            "abu-dhabi": "Abu Dhabi",
+            "sharjah": "Sharjah",
+            "ajman": "Ajman",
+            "umm-al-quwain": "Umm Al Quwain",
+            "ras-al-khaimah": "Ras Al Khaimah",
+            "fujairah": "Fujairah"
+          },
+          "nationality": "Nationality",
+          "nationalities": {
+            "philippines": "Philippines",
+            "indonesia": "Indonesia",
+            "sri-lanka": "Sri Lanka",
+            "ethiopia": "Ethiopia"
+          },
+          "experienceLevel": "Experience Level",
+          "experienceLevels": {
+            "0-2": "0 - 2 Years",
+            "3-5": "3 - 5 Years",
+            "5plus": "5+ Years"
+          },
+          "search": "Search",
+          "reset": "Reset Filters"
+        },
+        "results": {
+          "showing": "Showing",
+          "results": "Results",
+          "sortBy": "Sort by:",
+          "sortOptions": {
+            "relevance": "Most Relevant",
+            "experience": "Experience",
+            "recent": "Latest"
+          },
+          "noResults": "No results matched your search",
+          "maidCard": {
+            "fromAbroad": "From Abroad",
+            "from": "From {office}",
+            "age": "{count} Years",
+            "experienceYears": "{count} Years",
+            "available": "Available",
+            "viewProfile": "View Profile"
+          }
+        }
+      }
+    }
+  },
+  "Terms": {
+    "title": "Terms and Conditions",
+    "content": "<h2 class=\"text-xl font-semibold mt-8 mb-4\">Platform Definition</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">SAAHL Commercial Mediations is a digital platform designed to organize and display services offered by licensed domestic worker offices in the United Arab Emirates and to facilitate access and communication with them in a structured digital manner. The platform operates as a technical intermediary that allows the presentation of information and services without being a party to any contract or agreement between users and service offices.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Nature of the Service</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">The platform provides a structured environment where users can view services offered by licensed offices and communicate with them. The platform does not participate in employment processes, contractual arrangements, or the management of agreements between users and service offices.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">User Responsibility</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Users agree to use the platform in a lawful and responsible manner and to provide accurate and truthful information when registering or using the services. The user is fully responsible for any activity conducted through their account.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Office Responsibility</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Registered offices are solely responsible for the accuracy of the information they publish on the platform and for the services they provide to users. They must comply with all applicable laws and regulations within the United Arab Emirates.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Platform Liability Limitations</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">SAAHL operates solely as a technical intermediary. The platform is not responsible for any agreements, contracts, or arrangements made between users and service offices, nor for the quality, performance, or outcome of services provided by those offices.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Intellectual Property</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">All rights related to the platform, including its name, design, content, software, and trademarks, are the exclusive property of SAAHL Commercial Mediations and may not be copied, reproduced, or used without prior authorization.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Governing Law</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">These Terms and Conditions shall be governed and interpreted in accordance with the laws of the United Arab Emirates, and any disputes arising from them shall be subject to the jurisdiction of the competent courts within the country.</p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">Privacy Policy</h1>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Data Collected</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">The platform may collect basic user information such as name, phone number, email address, and usage data related to interactions with the platform.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">How Data Is Used</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Collected information may be used to operate the platform, improve services, facilitate communication with users, and enhance the overall user experience.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Data Protection</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">The platform takes reasonable technical and organizational measures to protect user data from unauthorized access, misuse, or disclosure.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Data Sharing When Legally Required</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">User information may be disclosed if required by law or when requested by competent authorities in accordance with applicable legal regulations.</p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">Payments and Refund Policy</h1>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Payments Through Payment Providers</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Payments related to platform services may be processed through authorized electronic payment providers. Such transactions are subject to the terms and policies of the respective payment service provider.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Digital Service Fees</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Any fees charged by the platform are considered digital service fees and are applied according to the services or packages offered within the platform.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Refund Conditions</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Refund requests are subject to the specific service conditions provided on the platform. Certain digital service fees may be non-refundable once the service has been delivered or activated.</p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">Acceptable Use Policy</h1>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Lawful Use</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Users must use the platform in compliance with applicable laws and in a manner consistent with the intended purpose of the platform.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Prevention of Fraud or Impersonation</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Users are prohibited from providing misleading information or impersonating any individual, organization, or service office.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Prevention of Hacking or Misuse</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Any attempt to gain unauthorized access to the platform’s systems, interfere with its functionality, or misuse its services is strictly prohibited.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Platform Right to Suspend Accounts</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">The platform reserves the right to suspend or terminate any account that violates these policies or uses the platform in a manner that may harm the platform or other users.</p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">Frequently Asked Questions and Contact</h1>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Platform Definition</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">SAAHL is a digital platform designed to organize and display services offered by licensed domestic worker offices and facilitate user access to those services in a structured way.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Role as an Intermediary</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">The platform acts solely as a digital intermediary for displaying information and facilitating communication. It does not participate in employment arrangements or contractual agreements between users and service offices.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">How to Use the Service</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Users can browse the services listed on the platform, select suitable options, and communicate directly with the relevant office using the information provided.</p>\n\n<h2 class=\"text-xl font-semibold mt-8 mb-4\">Contact Information</h2>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">Users may contact the platform administration through the contact channels provided on the website for inquiries or support. <a href=\"mailto:saahl2030@gmail.com\" class=\"text-primary hover:underline\" dir=\"ltr\">saahl2030@gmail.com</a></p>\n\n<h1 class=\"text-3xl font-bold mt-12 mb-6\">Limitation of Liability and Indemnification</h1>\n<p class=\"mb-4 text-muted-foreground leading-relaxed\">By using the SAAHL platform, users acknowledge that the platform functions solely as a technical intermediary for displaying services. Any agreements or arrangements are made directly between the user and the respective service office. The platform shall not be held legally or financially responsible for the outcomes of such interactions. Users agree to indemnify and hold the platform harmless from any claims, damages, or disputes arising from misuse of the platform, inaccurate information provided by users, or conflicts between users and service offices.</p>"
+  }
+}
